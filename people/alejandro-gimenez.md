@@ -23,3 +23,7 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
   - Add-ons: 6 months usage rights ($150), 12 months usage rights ($250), raw footage (+50%).
 - Michael provided the Qalzy direct product link for review and confirmed Qalzy is not yet selling on Amazon.
 - On 2026-11-27, reached agreement with [[people/michael-michelis]]: $300 flat fee, complimentary Qalzy scale ($199 value), and 10% affiliate commission. Alex also offered to enable Meta Partnership Ads on Instagram and Facebook, and offered bilingual English/Spanish content. Shipping address: 1005 Walford Dr., Forney, TX 75126. Michael accepted and requested vertical video format for Meta Partnership ads.
+- On 2026-11-28, reviewed Qalzy's standard agreement and requested schedule adjustments:
+  - Remove 6-month exclusivity and paid ad usage rights from the base package (offered to quote 60 days paid ads or exclusivity separately).
+  - Payment structure: 50% deposit ($150) upon receiving scale, brief, and contract; remaining 50% ($150) upon final delivery.
+  - Delivery SLA: First draft within 5–7 business days of receiving the working scale, final brief, and deposit.
