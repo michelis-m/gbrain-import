@@ -17,3 +17,4 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - Contacted by [[people/michael-michelis]] for a paid YouTube integration regarding the Qalzy AI kitchen scale.
 - On 2026-11-26, accepted Qalzy's partnership offer: $200 flat fee, a complimentary Qalzy smart scale unit, and tracked affiliate commission via Shopify Collabs for a dedicated YouTube video.
 - Planned deliverables include a product unboxing, comprehensive feature overview, and practical kitchen demonstrations highlighting Qalzy's AI food recognition and macro tracking capabilities.
+- On 2026-11-28, reviewed the formal partnership agreement and requested removing perpetual organic content usage, 60 days paid media usage, and six months category exclusivity from the base schedule, clarifying that the agreed $200 fee covers one dedicated YouTube video and ad rights/licensing/exclusivity are priced separately.
