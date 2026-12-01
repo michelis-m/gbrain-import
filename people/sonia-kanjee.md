@@ -22,6 +22,7 @@ Founder and CEO of BRDG (`www.brdg.us`), an advisory practice specializing in US
 - Outlined three operating structures: (1) UK Ltd direct sales (Form 1120-F protective return + Form 8833), (2) UK Ltd with US LLC disregarded entity (pro forma Form 1120 + Form 5472), and (3) UK Ltd with US C-Corporation subsidiary (transfer pricing at cost + 20–25% markup).
 - Emphasized that physical inventory stored at ShipBots in California creates physical nexus that supersedes economic nexus thresholds ($100k/$500k) and mandates California corporate tax and sales tax filings.
 - Recommended ecosystem partners: Opus Virtual Offices (dedicated suite/lease for commercial banking), Stripe Atlas, Abacai / E-commerce Accountants, and automated sales tax software ($250/mo).
+- On 2026-11-30, followed up with [[people/kostas-koukoravas]] and [[people/michael-michelis]] on selecting a preferred US operating model so BRDG can prepare a fee proposal.
 
 ## Referenced by
 - Referenced in [BRDG: US Operating Models, Customs Regulations & Nexus Strategy](../meetings/2026-10-22_BRDG_US_Operating_Models_and_Wholesale_Expansion)

@@ -46,6 +46,7 @@ trust_tier: agent_written
 - On 2026-10-19, provided refund status update confirming all problematic orders on the list have been fully refunded except for 6 orders where COGS and shipping are refunded but duties/taxes remain pending with Billing & Finance. Also responded to Kostas' request for the Shenzhen warehouse address for freight forwarder pick-up.
 - On 2026-10-23, coordinated with [[people/kostas-koukoravas]] on palletizing stock for ocean freight pickup by Qalzy's forwarder in Shenzhen, evaluating movement between bonded and non-bonded fulfillment centers.
 - On 2026-10-26, notified [[people/kostas-koukoravas]] that Qalzy must submit the Portless Wholesale Form via Airtable before the warehouse can prepare the bulk pallet order and release the Shenzhen pickup address.
+- On 2026-11-30, sent `Qalzy_Tariffs_Invoices_and_Logs.csv` on the August 2026 OpenBorder x Qalzy double-billing thread asking [[people/kostas-koukoravas]] to confirm affected EU orders (Kostas noted it dumped all EU orders rather than only double-charged ones and reminded Ryan that Sept/Oct EU orders also need adjustment). Also CC'd on Kostas's $3,100.78 tariff backbill dispute (Invoice 1085261124).
 
 ## Referenced by
 - Referenced in [Portless: Wholesale Form Prerequisite for Freight Palletization & Warehouse Pickup](../emails/2026-10-26_Portless_Wholesale_Pallet_Form_Requirement)

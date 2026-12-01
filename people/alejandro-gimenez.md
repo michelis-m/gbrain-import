@@ -27,3 +27,4 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
   - Remove 6-month exclusivity and paid ad usage rights from the base package (offered to quote 60 days paid ads or exclusivity separately).
   - Payment structure: 50% deposit ($150) upon receiving scale, brief, and contract; remaining 50% ($150) upon final delivery.
   - Delivery SLA: First draft within 5–7 business days of receiving the working scale, final brief, and deposit.
+- On 2026-11-30, digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.
