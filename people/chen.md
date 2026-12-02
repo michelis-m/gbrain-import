@@ -19,3 +19,4 @@ YouTube and short-form video creator contacted for potential Qalzy product revie
   - YouTube Shorts: $600 USD
 - On 2026-11-27, counter-offered to Qalzy's $300 budget proposal, suggesting a YouTube Short rather than a dedicated full-length review.
 - Requested establishing deliverables and package scope before executing collaboration agreements.
+- On 2026-12-01, accepted [[people/michael-michelis]]'s $700 USD counter-offer (50% upfront / 50% on delivery) for a full review video, stipulating full creative control/transparency (objective features + personal pros/cons) and 1 script revision round before lock. Noted he is currently booked out 2 months for posting and asked if that timeline works.
