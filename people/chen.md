@@ -20,3 +20,4 @@ YouTube and short-form video creator contacted for potential Qalzy product revie
 - On 2026-11-27, counter-offered to Qalzy's $300 budget proposal, suggesting a YouTube Short rather than a dedicated full-length review.
 - Requested establishing deliverables and package scope before executing collaboration agreements.
 - On 2026-12-01, accepted [[people/michael-michelis]]'s $700 USD counter-offer (50% upfront / 50% on delivery) for a full review video, stipulating full creative control/transparency (objective features + personal pros/cons) and 1 script revision round before lock. Noted he is currently booked out 2 months for posting and asked if that timeline works.
+- On 2026-12-02, confirmed prior experience reviewing calorie tracking apps, expressed interest in testing Qalzy against them, and provided shipping details (`4317 Tyndall Avenue, Victoria BC V8N3R9, Canada`; phone `2508868862`) asking for shipping ETA since publishing before January is tight.

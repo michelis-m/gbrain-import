@@ -17,6 +17,7 @@ Chief of Staff at OpenBorder assisting executive leadership ([[people/richard-ho
 - Coordinating between OpenBorder and Portless account managers to align billing data, expecting resolution by early next week.
 - On 2026-09-22, provided an update that OpenBorder believes their tariff billing is correct (orders above de minimis or via Asendia HK), but is awaiting Portless confirmation to ensure no duplicate billing; call scheduled with Portless for Thursday.
 - On 2026-09-25, reported that Portless admitted their billing error: Portless incorrectly applied US COGS to the declared value field, wrongly treating orders as under de minimis and imposing £3 small parcel fees; confirmed OpenBorder's Invoice 5091 is correct and offered to nudge Portless to credit Qalzy.
+- On 2026-12-02, confirmed with [[people/kostas-koukoravas]] that OpenBorder should be included on future sporadic Kickstarter batch emails to Portless so late backer shipments are properly logged in their system.
 
 ## Referenced by
 

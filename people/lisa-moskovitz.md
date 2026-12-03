@@ -24,3 +24,4 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - Referenced in [Daily Email Summary: 2026-11-16](../emails/2026-11-16_daily_emails)
 
 - On 2026-11-19, [[people/michael-michelis]] confirmed order creation in Shopify, payment of the 50% deposit invoice, and scale dispatch. Lisa confirmed receipt and agreed to notify the team once the device arrives to align on filming.
+- On 2026-12-02, sent her initial video script idea covering four scenarios where calorie/macro tracking helps (GLP-1 under-eating, diabetes carb/insulin management, athletic performance/recovery, intentional weight loss). Michael replied he will review it with the team after traveling.
