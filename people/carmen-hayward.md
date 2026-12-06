@@ -26,3 +26,9 @@ Nutrition and fitness coach specializing in metabolic health, portion awareness,
 - Referenced in [Qalzy Influencer Pipeline: Agreements & Creator Outreach](../emails/2026-10-01_Influencer_Partnerships_and_Outreach)
 - Referenced in [Qalzy Influencer Partnerships: One2One Diabetes Payment & Fit with Yasmin Invoice](../emails/2026-10-05_Influencer_Partnerships_One2One_Diabetes_and_Fit_with_Yasmin)
 - Referenced in [Creator Operations: Carmen Hayward Contract Terms & Outbound Outreach](../emails/2026-10-06_Influencer_Outreach_and_Carmen_Hayward_Terms)
+
+## Timeline
+
+- **2026-09-24** — received a paid partnership outreach from [[people/michael-michelis]].
+- **2026-09-28** — followed up requesting the partnership agreement. [[people/michael-michelis]] replied that Qalzy is assembling a creator cohort to synchronize campaign rollout and will deliver agreements shortly; Carmen confirmed.
+- **2026-10-06** — reviewed bilateral partnership agreement and requested revisions: $120 fee for 1 Reel, removing raw footage and Meta Partnership Ad/whitelisting rights, capping paid usage to 60 days, capping organic usage to 12 month...

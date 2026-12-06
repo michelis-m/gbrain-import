@@ -28,3 +28,8 @@ Registered Dietitian, Certified Diabetes Educator, and founder of Whitness Nutri
 - On 2026-11-19, [[people/michael-michelis]] paid the $250 QuickBooks invoice via PayPal and confirmed scale dispatch, awaiting delivery confirmation before filming commences.
 - On 2026-12-05, replied to Michael's filming tips asking to confirm Qalzy brand pronunciation ("cal-see" vs. "kwal-see") ahead of filming.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
+
+## Timeline
+
+- **2026-11-16** — [[people/michael-michelis]] and Whitney finalized terms for a paid creator partnership.
+- **2026-11-17** — submitted QuickBooks invoice #1175 for the initial 50% deposit (50.00), which was paid by [[people/michael-michelis]]. Complimentary scale dispatched to her Dallas address.

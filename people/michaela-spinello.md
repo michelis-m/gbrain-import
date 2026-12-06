@@ -13,3 +13,7 @@ Working on Creator Partnerships for Qalzy with guaranteed results.
 
 ## Facts
 - Works alongside Victoria Akinlade.
+
+## Timeline
+
+- **2026-09-04** — Entity profile for Michaela Spinello recorded in GBrain.

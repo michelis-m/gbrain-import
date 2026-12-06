@@ -43,3 +43,11 @@ title: Tristan Wilbert
 - Referenced in [Namzi Growing: Creator Shortlist Delivered](../emails/2026-10-03_Namzi_Creator_Shortlist_Delivered)
 - Referenced in [Daily Email Summary: 2026-10-03](../emails/2026-10-03_daily_emails)
 - Referenced in [Agency Operations: Namzi Creator Contract Enforcement & SPG Invoice Reconciliation](../emails/2026-10-05_Namzi_and_SPG_Operations)
+
+## Timeline
+
+- **2026-08-25** — Sent the initial contract and setup fee payment link ($2,000 paid on 2026-08-25).
+- **2026-09-16** — [[people/kostas-koukoravas]] issued an ultimatum demanding an immediate progress update or a full refund of the $2,000 fee.
+- **2026-09-22** — [[people/kostas-koukoravas]] escalated after 6 days of silence following Tristan's promise of an immediate update, explicitly demanding confirmation of when the $2,000 refund will be processed.
+- **2026-09-25** — [[people/kostas-koukoravas]] issued a final ultimatum rejecting Tristan's excuse of emails landing in spam; cited peer warnings from Pulsetto and demanded an immediate $2,000 refund, warning of public contract breach...
+- **2026-09-29** — Tristan formally refused the refund request, stating Namzi is actively delivering the service and the contract does not permit refunds; claimed the first batch of creators is ready for approval, and proposed setting u...

@@ -14,3 +14,7 @@ aliases:
 ## Referenced by
 
 - Referenced in [Ilda Prifti](../people/ilda-prifti)
+
+## Timeline
+
+- **2026-10-04** — **Milestone:** Turning 3 on 4 October 2026 (celebration at Playspace Anfil, Anoixi).

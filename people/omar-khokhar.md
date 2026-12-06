@@ -28,3 +28,11 @@ title: Dr. Omar Khokhar
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
 - On 2026-12-05, replied to [[people/michael-michelis]]'s follow-up noting his daughter is visiting this weekend to help film a better video, and asked how to tell the scale to ignore the weight of the plate (tare function).
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
+
+## Timeline
+
+- **2026-11-09** — accepted Qalzy's paid collaboration proposal:
+- **2026-11-10** — [[people/michael-michelis]] shared the standard creator collaboration agreement Google Doc for review, feedback, and execution. Awaiting shipping address dispatch.
+- **2026-11-11** — confirmed agreement to Qalzy's collaboration terms:
+- **2026-11-12** — reviewed, signed, and returned the executed creator contract. Provided shipping address for complimentary black scale (3 Smokey Court, Bloomington, IL 61704, phone 309-696-1294). Inquired about PayPal payment; [[peopl...
+- **2026-11-13** — confirmed that his PayPal payout address matches his primary email (`okhokhar78@yahoo.com`) for the initial $125 upfront deposit invoice.

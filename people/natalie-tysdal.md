@@ -20,3 +20,7 @@ Former television news anchor, journalist, and host of the *Natalie Tysdal Podca
 
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-10-11](../emails/2026-10-11_daily_emails)
+
+## Timeline
+
+- **2026-10-11** — [[people/michael-michelis]] reached out following up on an Instagram DM offering a creator partnership.

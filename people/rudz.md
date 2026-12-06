@@ -27,3 +27,9 @@ Support representative at [[companies/redo]] managing returns processing, wareho
 - Referenced in [Daily Email Summary: 2026-10-22](../emails/2026-10-22_daily_emails)
 - Referenced in [Redo Returns: Returns #2289 and #2085 Physical Inspection Resolutions](../emails/2026-10-23_Redo_Returns_2289_and_2085_Inspection_Resolution)
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
+
+## Timeline
+
+- **2026-10-20** — communicated with [[people/kostas-koukoravas]] regarding return #2085 and return #2231.
+- **2026-10-22** — escalated Return #2289 to the SLC warehouse inspection team for human review after [[people/kostas-koukoravas]] challenged an automated 'broken' grading that showed an intact box without damage.
+- **2026-10-23** — followed up on Return #2085 with the Netherlands warehouse team. Confirmed the unit is in good physical condition and operating normally, clarifying that its "Flagged" status was solely because of the "Open Packaging...

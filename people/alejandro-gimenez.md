@@ -28,3 +28,10 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
   - Payment structure: 50% deposit ($150) upon receiving scale, brief, and contract; remaining 50% ($150) upon final delivery.
   - Delivery SLA: First draft within 5–7 business days of receiving the working scale, final brief, and deposit.
 - On 2026-11-30, digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.
+
+## Timeline
+
+- **2026-11-26** — contacted by [[people/michael-michelis]] regarding a YouTube creator collaboration.
+- **2026-11-27** — reached agreement with [[people/michael-michelis]]: $300 flat fee, complimentary Qalzy scale ($199 value), and 10% affiliate commission. Alex also offered to enable Meta Partnership Ads on Instagram and Facebook, and...
+- **2026-11-28** — reviewed Qalzy's standard agreement and requested schedule adjustments:
+- **2026-11-30** — digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.

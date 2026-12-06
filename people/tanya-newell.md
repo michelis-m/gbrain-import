@@ -20,3 +20,8 @@ UK food and cooking appliance creator contacted by [[people/michael-michelis]] f
   - 6-month testing period prior to publishing a review.
   - Complete editorial freedom to express honest opinions (positive or negative).
   - Clarified retention of review unit.
+
+## Timeline
+
+- **2026-11-26** — contacted by [[people/michael-michelis]] with an initial partnership offer ($200 fee + complimentary Qalzy scale + affiliate commission).
+- **2026-11-27** — responded expressing interest in Qalzy's carbohydrate tracking capabilities, noting that her husband has Type 1 diabetes and requires accurate carb tracking rather than general calorie tracking.

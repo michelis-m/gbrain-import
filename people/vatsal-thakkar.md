@@ -19,3 +19,7 @@ Physician and health practitioner who connected with [[companies/qalzy]] regardi
 - Referenced in [Daily Email Summary: 2026-10-16](../emails/2026-10-16_daily_emails)
 - Referenced in [Daily Email Summary: 2026-10-20](../emails/2026-10-20_daily_emails)
 - Referenced in [Daily Email Summary: 2026-10-22](../emails/2026-10-22_daily_emails)
+
+## Timeline
+
+- **2026-10-16** — accepted a calendar meeting invitation with [[people/michael-michelis]] for Tuesday, October 20, 2026 at 4:00 PM – 4:20 PM EEST (9:00 AM – 9:20 AM EDT).

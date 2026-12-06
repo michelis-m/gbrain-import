@@ -29,3 +29,10 @@ Redo SLC warehouse support personnel handling physical inspection, verification,
 - Referenced in [Daily Email Summary: 2026-10-22](../emails/2026-10-22_daily_emails)
 - Referenced in [Redo Returns: Returns #2289 and #2085 Physical Inspection Resolutions](../emails/2026-10-23_Redo_Returns_2289_and_2085_Inspection_Resolution)
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
+
+## Timeline
+
+- **2026-10-16** — was looped in by [[people/rudz-redo]] to perform a physical inspection on Return #2189 at the Redo Salt Lake City warehouse facility.
+- **2026-10-17** — physically inspected Return #2189 and confirmed the unit was completely factory sealed with unopened packaging, overturning its initial "damaged" misclassification.
+- **2026-10-22** — confirmed that a software/process flaw in Redo's SLC warehouse inspection workflow caused multiple factory-sealed and new condition Qalzy scales (including return #2231) to be misgraded as damaged. Confirmed the flaw...
+- **2026-10-23** — investigated Return #2289 at the SLC warehouse. Following [[people/kostas-koukoravas]]' guidance on pairing directly through the Qalzy mobile app rather than phone settings, successfully connected the unit, verified i...

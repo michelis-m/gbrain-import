@@ -24,3 +24,11 @@ title: Heather Grapperhaus
 - On 2026-11-19, confirmed retrieving the scale from her mail locker, but informed Michael that she fractured her left wrist and is in a hard cast for ~4 weeks. [[people/michael-michelis]] agreed to pause filming until she recovers.
 - On 2026-12-05, checked in to report her hard cast comes off Monday, December 7, praised the scale from informal use, and asked what to focus on next week to get content moving.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
+
+## Timeline
+
+- **2026-11-05** — reviewed and accepted Qalzy's paid collaboration agreement to produce an educational Reel showcasing meal prep and macro tracking with the Qalzy AI scale.
+- **2026-11-06** — [[people/michael-michelis]] confirmed Qalzy agreed to the 60-day paid advertising term, removed the exclusivity clause entirely, and clarified raw clip testing within the 60-day window. Heather accepted the finalized...
+- **2026-11-06** — (evening), Heather returned the fully executed and signed collaboration agreement images, officially activating the partnership.
+- **2026-11-09** — provided shipping details for scale dispatch (334 Allesandra Dr, Clayton, NC 27527, PH: 314-783-6404) and inquired regarding preferred invoice payment methods for the $150 deposit (PayPal, manual check, etc.).
+- **2026-11-10** — [[people/michael-michelis]] confirmed a Qalzy scale shipment has been arranged. Heather submitted her $150 invoice (Invoice #0001 under Heather Thixton via PayPal); Michael forwarded it to [[people/kostas-koukoravas]]...

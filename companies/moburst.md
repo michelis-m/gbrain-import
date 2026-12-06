@@ -42,3 +42,7 @@ A marketing agency pitching Qalzy on a PR program under its Uproar brand. The on
 ## Referenced by
 
 - Referenced in [Uproar PR for Qalzy](../emails/2026-08-13-uproar-pr-for-qalzy)
+
+## Timeline
+
+- **2026-07-29** — Mike Harris and Michael spoke on a call on or about Wednesday 29 July 2026, after which Harris sent a PR program proposal on 31 July.

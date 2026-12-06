@@ -24,3 +24,7 @@ Founder of Posted, an automated creator marketing and performance UGC platform c
 
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
+
+## Timeline
+
+- **2026-10-23** — pitched [[people/michael-michelis]] on using Posted for Qalzy creator outreach and ad replication.

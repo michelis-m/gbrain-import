@@ -15,3 +15,7 @@ Freeman contact managing booth graphic production for Qalzy's CES 2027 Eureka Pa
 
 ## Facts & Notes
 - On 2026-12-01 (forwarded to [[people/michael-michelis]] by [[people/kostas-koukoravas]] on 2026-12-02), sent the Booth Graphics Proof for Qalzy Booth #61855 (Eureka Park Upgrade Package, **$1,548.75 + tax**), requesting Reply-All `"APPROVED FOR PRODUCTION"` to begin printing.
+
+## Timeline
+
+- **2026-12-01** — (forwarded to [[people/michael-michelis]] by [[people/kostas-koukoravas]] on 2026-12-02), sent the Booth Graphics Proof for Qalzy Booth #61855 (Eureka Park Upgrade Package, **$1,548.75 + tax**), requesting Reply-All `...

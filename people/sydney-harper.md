@@ -25,3 +25,8 @@ Senior Coordinator at CTA managing exhibitor placement and onboarding for Eureka
 
 - Referenced in [CES 2027 Eureka Park Application Accepted](../emails/2026-09-18-ces-eureka-park-application-accepted)
 - Referenced in [Daily Email Summary: 2026-09-18](../emails/2026-09-18_daily_emails)
+
+## Timeline
+
+- **2026-09-18** — Corresponded with [[people/kostas-koukoravas]] on 2026-09-18 regarding booth assignment and space availability.
+- **2026-09-30** — received follow-up from [[people/kostas-koukoravas]] inquiring about booth allocation progress for Eureka Park at CES 2027.

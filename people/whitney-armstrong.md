@@ -15,3 +15,7 @@ Reached out to [[people/kostas-koukoravas]] and [[people/michael-michelis]] on b
 ## Facts & Notes
 - On 2026-12-02, emailed regarding a segment titled *"Making Healthy Eating Easier: Smarter Nutrition Tracking at Home"* and requested a brief call.
 - [[people/michael-michelis]] replied that both founders are traveling for the next few days and asked for availability in a couple of weeks.
+
+## Timeline
+
+- **2026-12-02** — emailed regarding a segment titled *"Making Healthy Eating Easier: Smarter Nutrition Tracking at Home"* and requested a brief call.

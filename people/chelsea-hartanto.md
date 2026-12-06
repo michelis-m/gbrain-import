@@ -35,3 +35,10 @@ Chief of Staff at OpenBorder assisting executive leadership ([[people/richard-ho
 - Referenced in [Norway VOEC Registration & Portless / OpenBorder Duty Exclusion](../emails/2026-10-01_OpenBorder_Portless_Norway_VOEC)
 - Referenced in [Daily Email Summary: 2026-10-06](../emails/2026-10-06_daily_emails)
 - Referenced in [Logistics & Supply Chain: Portless Invoices, Kickstarter Import 10 & Customs Delivery](../emails/2026-10-06_Portless_Invoices_and_Delivery_Fulfillment)
+
+## Timeline
+
+- **2026-09-18** — responded to [[people/kostas-koukoravas]] regarding disputed tariff double-charges on August 2026 Invoice 5091.
+- **2026-09-22** — provided an update that OpenBorder believes their tariff billing is correct (orders above de minimis or via Asendia HK), but is awaiting Portless confirmation to ensure no duplicate billing; call scheduled with Portle...
+- **2026-09-25** — reported that Portless admitted their billing error: Portless incorrectly applied US COGS to the declared value field, wrongly treating orders as under de minimis and imposing £3 small parcel fees; confirmed OpenBorde...
+- **2026-12-02** — confirmed with [[people/kostas-koukoravas]] that OpenBorder should be included on future sporadic Kickstarter batch emails to Portless so late backer shipments are properly logged in their system.

@@ -15,3 +15,7 @@ Regional economic development representative attending CES 2027 (Jan 6–9, 2027
 
 ## Facts & Notes
 - On 2026-12-01, emailed [[people/michael-michelis]] requesting a 10–15 minute meeting at CES 2027 to discuss potential European R&D, engineering, or supply-chain expansion incentives and partner introductions in Castilla y León, Spain.
+
+## Timeline
+
+- **2026-12-01** — emailed [[people/michael-michelis]] requesting a 10–15 minute meeting at CES 2027 to discuss potential European R&D, engineering, or supply-chain expansion incentives and partner introductions in Castilla y León, Spain.

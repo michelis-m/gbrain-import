@@ -22,3 +22,7 @@ Exhibitor services internet project manager handling networking infrastructure, 
 ## Referenced by
 - Referenced in [CES 2027: Venetian Expo Booth 61855 Exhibitor Internet Policy](../emails/2026-11-18_CES_Venetian_Expo_Booth_61855_Internet_Policy)
 - Referenced in [Daily Email Summary: 2026-11-18](../emails/2026-11-18_daily_emails)
+
+## Timeline
+
+- **2026-11-18** — contacted [[people/kostas-koukoravas]] regarding networking options for Qalzy's CES 2027 booth (Booth 61855). Clarified that Venetian Expo does not allow exhibitors to connect personal routers to standard shared inter...

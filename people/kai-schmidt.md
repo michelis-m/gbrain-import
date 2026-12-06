@@ -16,3 +16,7 @@ title: Kai Schmidt
   - Verified that manual database entries (green checkmark) are unaffected; bug is isolated to camera-scanned nutrition labels.
 - Noted and praised a recent firmware improvement: the scale now turns on with a significantly shorter button hold time.
 - [[people/kostas-koukoravas]] confirmed the engineering team is preparing a fix and validated that the shorter power button latency was an intentional UX improvement rolled out based on customer feedback.
+
+## Timeline
+
+- **2026-11-13** — reported a significant bug in automatic nutrition label scanning via email:

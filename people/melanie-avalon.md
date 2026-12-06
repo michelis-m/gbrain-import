@@ -21,3 +21,7 @@ Prominent health/biohacking influencer, SAG-AFTRA actress, and host of top-chart
 ## Referenced by
 
 - Referenced in [Melanie Avalon Podcast Outreach Interest](../emails/2026-09-08-melanie-avalon-podcast-invitation-interest)
+
+## Timeline
+
+- **2026-09-08** — Expressed strong interest on 2026-09-08 in featuring Qalzy ("Building the OURA of nutrition tracking") and trying the scale.

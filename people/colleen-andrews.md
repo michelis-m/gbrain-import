@@ -15,3 +15,7 @@ title: Colleen Andrews
   - Address: 7232 SW 63RD ST, Ocala, FL 34474
   - Email: crandrews80@gmail.com
 - Partnering on dedicated video creative demonstrating the Qalzy AI kitchen scale.
+
+## Timeline
+
+- **2026-11-06** — reviewed Qalzy's collaboration agreement doc (`Qalzy_Influencer_Content_Creator_Colleen_Andrews.docx`) and populated her details:

@@ -14,3 +14,7 @@ AI systems and connected products builder at The B Team, specializing in compute
 ## Facts & Notes
 - On 2026-11-29, sent inbound outreach to [[people/michael-michelis]] referencing Qalzy's camera-based food recognition and macro tracking kitchen scale.
 - Offered to share ideas and provide engineering capacity to support vision models and companion app development.
+
+## Timeline
+
+- **2026-11-29** — sent inbound outreach to [[people/michael-michelis]] referencing Qalzy's camera-based food recognition and macro tracking kitchen scale.

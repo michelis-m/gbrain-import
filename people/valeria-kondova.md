@@ -21,3 +21,7 @@ Venture Capital Analyst at The First Thirty Capital (TFT), a London-based early-
 ## Referenced by
 - Referenced in [Investor Outreach: The First Thirty Capital](../emails/2026-10-07_The_First_Thirty_Capital_VC_Introduction)
 - Referenced in [Daily Email Summary: 2026-10-07](../emails/2026-10-07_daily_emails)
+
+## Timeline
+
+- **2026-10-07** — initiated inbound outreach to [[people/kostas-koukoravas]] and [[people/michael-michelis]].

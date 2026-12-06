@@ -16,3 +16,7 @@ Host of the *Fast Keto / Ketogenic Girl* podcast and author specializing in keto
 - On 2026-11-06, [[people/michael-michelis]] pitched Vanessa for a podcast guest appearance to discuss building Qalzy as the "OURA of nutrition tracking".
 - Vanessa responded expressing strong interest in Qalzy's AI scale innovation and shared paid sponsorship options for show integration.
 - Michael politely declined paid podcast partnerships at this time due to current budget constraints, offering to revisit opportunities in the future.
+
+## Timeline
+
+- **2026-11-06** — [[people/michael-michelis]] pitched Vanessa for a podcast guest appearance to discuss building Qalzy as the "OURA of nutrition tracking".

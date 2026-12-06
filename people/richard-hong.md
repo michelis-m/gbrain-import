@@ -23,3 +23,7 @@ Co-founder at OpenBorder handling international trade compliance, VAT filings, a
 - Referenced in [OpenBorder vs. Portless Invoice Duty Reconciliation Status](../emails/2026-09-18-openborder-portless-invoice-duty-reconciliation)
 - Referenced in [Chelsea Hartanto](../people/chelsea-hartanto)
 - Referenced in [OpenBorder & Portless Billing Error Confirmed & Tariff Reconciliation](../emails/2026-09-25-openborder-portless-billing-error-resolved)
+
+## Timeline
+
+- **2026-09-17** — [[people/kostas-koukoravas]] flagged potential double-charging of European import duties between OpenBorder invoice 5091 (charging $3.51 for order 1930) and Portless invoice 1085260818 (charging $3.42 for the same ord...

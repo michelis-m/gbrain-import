@@ -14,3 +14,7 @@ AWS Startups EMEA specialist offering dedicated AWS Activate support to Qalzy.
 
 ## Facts & Notes
 - On 2026-12-02, emailed [[people/michael-michelis]] offering a 10 to 15 minute dedicated support call under AWS Activate (technical guidance, partner connections, scaling resources).
+
+## Timeline
+
+- **2026-12-02** — emailed [[people/michael-michelis]] offering a 10 to 15 minute dedicated support call under AWS Activate (technical guidance, partner connections, scaling resources).

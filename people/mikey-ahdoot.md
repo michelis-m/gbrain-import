@@ -28,3 +28,7 @@ Primary business development and client success executive at ShipBots, a 3PL ful
 ## Referenced by
 - Referenced in [ShipBots: December Timeline Confirmation & Onboarding Kickoff](../emails/2026-10-21_ShipBots_December_Timeline_Approval_and_Onboarding)
 - Referenced in [Daily Email Summary: 2026-10-21](../emails/2026-10-21_daily_emails)
+
+## Timeline
+
+- **2026-10-19** — re-engaged with Kostas to finalize ocean freight transfer of 4,200 units from China. Confirmed December container arrivals are optimal due to low seasonal inbound competition, with receiving completed in ~3 business d...
