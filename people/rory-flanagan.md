@@ -22,3 +22,5 @@ US patent practitioner engaged by [[companies/qalzy]] via Upwork to handle repre
 - Referenced in [Upwork: Rory Flanagan Patent Filing Deposit](../emails/2026-11-23_Upwork_Rory_Flanagan_Patent_Filing_Deposit)
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
 - Referenced in [Daily Email Summary: 2026-11-26](../emails/2026-11-26_daily_emails)
+- On 2026-12-05, submitted work for approval on Upwork Milestone 2 ("PCT") noting *"PCT POA docs have been submitted."* Also sent two Upwork messages requiring review.
+- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)

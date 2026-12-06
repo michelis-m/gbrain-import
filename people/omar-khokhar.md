@@ -26,3 +26,5 @@ title: Dr. Omar Khokhar
 - On 2026-11-13, confirmed that his PayPal payout address matches his primary email (`okhokhar78@yahoo.com`) for the initial $125 upfront deposit invoice.
 - On 2026-11-23, confirmed receipt and setup of his Qalzy scale ("yep, I installed it and weighed a few things and I'll keep tinkering with it and make a video this week"). Michael offered content support and confirmed anticipation of the video.
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
+- On 2026-12-05, replied to [[people/michael-michelis]]'s follow-up noting his daughter is visiting this weekend to help film a better video, and asked how to tell the scale to ignore the weight of the plate (tare function).
+- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)

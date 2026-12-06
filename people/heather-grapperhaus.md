@@ -22,3 +22,5 @@ title: Heather Grapperhaus
 - On 2026-11-10, [[people/michael-michelis]] confirmed a Qalzy scale shipment has been arranged. Heather submitted her $150 invoice (Invoice #0001 under Heather Thixton via PayPal); Michael forwarded it to [[people/kostas-koukoravas]], who completed the payment.
 
 - On 2026-11-19, confirmed retrieving the scale from her mail locker, but informed Michael that she fractured her left wrist and is in a hard cast for ~4 weeks. [[people/michael-michelis]] agreed to pause filming until she recovers.
+- On 2026-12-05, checked in to report her hard cast comes off Monday, December 7, praised the scale from informal use, and asked what to focus on next week to get content moving.
+- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)

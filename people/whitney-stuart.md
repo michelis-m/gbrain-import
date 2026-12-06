@@ -26,3 +26,5 @@ Registered Dietitian, Certified Diabetes Educator, and founder of Whitness Nutri
 - Referenced in [Whitney Stuart: Paid Partnership Agreement Signed ($500)](../emails/2026-11-16_Whitney_Stuart_Partnership_Agreement_Signed)
 
 - On 2026-11-19, [[people/michael-michelis]] paid the $250 QuickBooks invoice via PayPal and confirmed scale dispatch, awaiting delivery confirmation before filming commences.
+- On 2026-12-05, replied to Michael's filming tips asking to confirm Qalzy brand pronunciation ("cal-see" vs. "kwal-see") ahead of filming.
+- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
