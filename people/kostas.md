@@ -1,6 +1,7 @@
 ---
 type: person
 title: Kostas
+merged_into: people/kostas-koukoravas
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-25T10:23:02.451Z'

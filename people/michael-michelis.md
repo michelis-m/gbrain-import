@@ -1,6 +1,13 @@
 ---
 type: person
 title: Michael Michelis
+aliases:
+  - Michael
+  - michael@qalzy.com
+  - michael@nutrioscale.com
+  - michelis-m
+  - Michail
+  - Micheal
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-24T23:14:26.904Z'

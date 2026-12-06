@@ -1,6 +1,7 @@
 ---
 type: person
 title: Michael Michelis
+merged_into: people/michael-michelis
 aliases:
   - Michael
   - michael@qalzy.com

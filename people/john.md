@@ -1,6 +1,7 @@
 ---
 type: person
 title: John
+merged_into: people/john-karunungan
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-22T08:30:59.413Z'

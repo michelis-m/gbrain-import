@@ -1,7 +1,7 @@
 ---
 name: search-modes
 description: Three named search modes (conservative / balanced / tokenmax). Pick one at install; everything else inherits.
-type: convention
+type: note
 ---
 
 # Convention: Search Modes (v0.32.3)

@@ -1,5 +1,5 @@
 ---
-type: reference
+type: note
 title: Qalzy Product SKUs and HS Codes
 tags:
   - customs
