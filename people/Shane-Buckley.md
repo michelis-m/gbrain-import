@@ -1,6 +1,8 @@
 ---
 type: person
 title: Shane Buckley
+aliases:
+  - shane@portless.com
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-22T08:30:55.304Z'

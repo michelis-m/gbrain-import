@@ -1,6 +1,8 @@
 ---
 type: person
 title: Alec (Redo Support / Onboarding)
+aliases:
+  - alec@redo.com
 ---
 
 # Alec (Redo Support / Onboarding)

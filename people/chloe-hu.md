@@ -1,6 +1,8 @@
 ---
 type: person
 title: Chloe Hu
+aliases:
+  - chloe@portless.com
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-15T23:02:33.832Z'

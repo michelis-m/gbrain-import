@@ -5,6 +5,9 @@ aliases:
   - Montessorians School
   - Montessori Community School
   - montessori_community_school_gr
+  - contact@montessorians.gr
+  - Montessorians Team
+  - montessorians.gr
 subtype: company
 source_kind: put_page
 ingested_via: put_page

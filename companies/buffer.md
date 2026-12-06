@@ -1,0 +1,14 @@
+---
+type: company
+title: Buffer
+aliases:
+  - buffer.com
+---
+
+# Buffer
+
+Social media scheduling and publishing platform used by [[companies/qalzy]].
+
+## Timeline
+
+- **2026-12-06** — Added as canonical company entity page to resolve recurring Gmail and calendar mentions.

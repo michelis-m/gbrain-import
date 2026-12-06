@@ -1,6 +1,8 @@
 ---
 type: person
 title: Konnor Kah
+aliases:
+  - konnor@redo.com
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-25T10:23:03.653Z'

@@ -1,6 +1,11 @@
 ---
 type: person
 title: Kostas Koukoravas
+aliases:
+  - Kostas
+  - Konstantinos Koukoravas
+  - kostas@qalzy.com
+  - kostas@nutrioscale.com
 source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-24T23:14:27.080Z'
