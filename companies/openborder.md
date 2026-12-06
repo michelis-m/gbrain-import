@@ -6,6 +6,8 @@ source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-16T18:20:23.053Z'
 trust_tier: agent_written
+aliases:
+  - openborder.com
 ---
 
 # OpenBorder

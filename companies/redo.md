@@ -6,6 +6,9 @@ source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-23T23:03:58.159Z'
 trust_tier: agent_written
+aliases:
+  - redo.com
+  - getredo.com
 ---
 
 # Redo

@@ -6,6 +6,8 @@ source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-04T18:03:44.416Z'
 trust_tier: agent_written
+aliases:
+  - jensonventures.com
 ---
 
 # Jenson Ventures

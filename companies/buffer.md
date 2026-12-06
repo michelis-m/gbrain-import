@@ -2,6 +2,7 @@
 type: company
 title: Buffer
 aliases:
+  - buffermail.com
   - buffer.com
 ---
 

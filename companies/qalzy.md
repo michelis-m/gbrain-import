@@ -2,6 +2,7 @@
 type: company
 title: Qalzy
 aliases:
+  - qalzy.us
   - QALZY LTD
   - Qalzy Ltd
   - Nutrioscale

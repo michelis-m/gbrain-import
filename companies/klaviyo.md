@@ -3,6 +3,8 @@ type: company
 title: Klaviyo
 subtype: company
 trust_tier: agent_written
+aliases:
+  - klaviyo.com
 ---
 
 # Klaviyo

@@ -2,6 +2,8 @@
 type: person
 title: Kostas Koukoravas
 aliases:
+  - kostask@qalzy.us
+  - kostask@qalzy.co
   - Kostas
   - Konstantinos Koukoravas
   - kostas@qalzy.com

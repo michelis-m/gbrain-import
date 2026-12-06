@@ -6,6 +6,9 @@ source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-08T23:03:17.181Z'
 trust_tier: agent_written
+aliases:
+  - reddit.com
+  - Reddit Ads
 ---
 
 # Reddit

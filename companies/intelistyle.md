@@ -6,6 +6,9 @@ source_kind: put_page
 ingested_via: put_page
 ingested_at: '2026-10-20T23:11:07.239Z'
 trust_tier: agent_written
+aliases:
+  - intelistyle.co.uk
+  - intelistyle.com
 ---
 
 # Intelistyle
