@@ -4,11 +4,14 @@ title: ecosistant
 aliases:
   - ecosistant.eu
   - info@ecosistant.eu
+subtype: company
 ---
 
 # ecosistant
 
 European EPR and packaging compliance service working with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

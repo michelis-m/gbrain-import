@@ -25,6 +25,8 @@ Support specialist at [[companies/portless]] handling order management, cancella
 - Referenced in [Daily Email Summary: 2026-10-22](../emails/2026-10-22_daily_emails)
 - Referenced in [Portless Logistics: Customs Inspection Notice & European Return Rerouting](../emails/2026-10-22_Portless_Customs_Inspections_and_EU_Rerouting)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-17** — placed an immediate fulfillment hold on order #2474 upon request from [[people/kostas-koukoravas]] while Qalzy clarified customer preferences regarding out-of-stock items.

@@ -29,6 +29,8 @@ Registered Dietitian, Certified Diabetes Educator, and founder of Whitness Nutri
 - On 2026-12-05, replied to Michael's filming tips asking to confirm Qalzy brand pronunciation ("cal-see" vs. "kwal-see") ahead of filming.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-16** — [[people/michael-michelis]] and Whitney finalized terms for a paid creator partnership.

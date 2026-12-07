@@ -5,11 +5,14 @@ aliases:
   - mongodb.com
   - MongoDB Atlas
   - mongodb-atlas@mongodb.com
+subtype: company
 ---
 
 # MongoDB
 
 Database infrastructure (MongoDB Atlas) used by [[companies/qalzy]] and [[companies/intelistyle]].
+
+<!-- timeline -->
 
 ## Timeline
 

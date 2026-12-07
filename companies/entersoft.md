@@ -4,11 +4,14 @@ title: Entersoft
 aliases:
   - entersoftone.gr
   - go.einvoice@entersoftone.gr
+subtype: company
 ---
 
 # Entersoft
 
 Greek e-invoicing and business software provider used by [[companies/montessorians]] and [[people/michael-michelis]].
+
+<!-- timeline -->
 
 ## Timeline
 

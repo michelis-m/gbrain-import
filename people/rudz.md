@@ -28,6 +28,8 @@ Support representative at [[companies/redo]] managing returns processing, wareho
 - Referenced in [Redo Returns: Returns #2289 and #2085 Physical Inspection Resolutions](../emails/2026-10-23_Redo_Returns_2289_and_2085_Inspection_Resolution)
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-20** — communicated with [[people/kostas-koukoravas]] regarding return #2085 and return #2231.

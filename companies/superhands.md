@@ -3,11 +3,14 @@ type: company
 title: Superhands
 aliases:
   - superhands.ee
+subtype: company
 ---
 
 # Superhands
 
 Operations and virtual support agency corresponding with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

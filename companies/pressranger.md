@@ -5,11 +5,14 @@ aliases:
   - Press Ranger
   - pressranger.com
   - info@pressranger.com
+subtype: company
 ---
 
 # PressRanger
 
 PR and journalist database / AI visibility platform used by [[companies/qalzy]] for press outreach.
+
+<!-- timeline -->
 
 ## Timeline
 

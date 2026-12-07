@@ -14,6 +14,8 @@ Local barber shop in Athens / Northern Suburbs.
 - Phone: `+30 21 0813 1185`
 - Primary Contact / Client: [[people/michael|Michael Michelis]]
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-22** — Entity profile for North Barber recorded in GBrain.

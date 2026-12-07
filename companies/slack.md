@@ -4,11 +4,14 @@ title: Slack
 aliases:
   - slack.com
   - feedback@slack.com
+subtype: company
 ---
 
 # Slack
 
 Team messaging and workspace platform used by [[companies/qalzy]] and [[companies/intelistyle]].
+
+<!-- timeline -->
 
 ## Timeline
 

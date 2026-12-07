@@ -4,11 +4,14 @@ title: Collabstr
 aliases:
   - collabstr.com
   - mailout.collabstr.com
+subtype: company
 ---
 
 # Collabstr
 
 Influencer and UGC creator marketplace used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

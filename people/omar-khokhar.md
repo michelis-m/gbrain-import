@@ -29,6 +29,8 @@ title: Dr. Omar Khokhar
 - On 2026-12-05, replied to [[people/michael-michelis]]'s follow-up noting his daughter is visiting this weekend to help film a better video, and asked how to tell the scale to ignore the weight of the plate (tare function).
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-09** — accepted Qalzy's paid collaboration proposal:

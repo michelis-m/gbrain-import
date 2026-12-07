@@ -19,6 +19,8 @@ Active Qalzy mobile app user who submitted an in-depth defect report regarding T
   - Causes an erratic 100–200 kcal deficit calculation discrepancy on the calorie ring display.
   - Reinstalling the app and restricting Apple Health permissions to steps-only did not resolve the issue.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-27** — submitted a detailed technical bug report to [[people/michael-michelis]] regarding calorie tracking on the iOS app.

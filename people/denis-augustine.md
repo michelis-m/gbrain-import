@@ -26,6 +26,8 @@ Dedicated Reddit Ads account representative assigned to Qalzy (`a2_jkg46exnryaq`
 - Referenced in [Daily Email Summary: 2026-10-13](../emails/2026-10-13_daily_emails)
 - Referenced in [Daily Email Summary: 2026-10-16](../emails/2026-10-16_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-08** — reached out to [[people/michael-michelis]] regarding Qalzy's Reddit Ads performance.

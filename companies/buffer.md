@@ -4,11 +4,14 @@ title: Buffer
 aliases:
   - buffermail.com
   - buffer.com
+subtype: company
 ---
 
 # Buffer
 
 Social media scheduling and publishing platform used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

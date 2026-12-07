@@ -10,6 +10,8 @@ role: Credentialed CES 2027 Media Creator (Nikki $mok3x Media)
 - **Contact:** `nikkismok3x@gmail.com`
 - **2026-12-03 Update:** Replied positively to Qalzy's CES 2027 demo pitch, asking to meet a founder and capture short-form booth content. Pending calendar hold created for Wednesday, Jan 6, 2027.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-12-03** — **2026-12-03 Update:** Replied positively to Qalzy's CES 2027 demo pitch, asking to meet a founder and capture short-form booth content. Pending calendar hold created for Wednesday, Jan 6, 2027.

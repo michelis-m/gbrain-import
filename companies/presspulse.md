@@ -3,11 +3,14 @@ type: company
 title: PressPulse
 aliases:
   - presspulse.ai
+subtype: company
 ---
 
 # PressPulse
 
 AI-assisted PR and journalist outreach platform used by [[companies/qalzy]] for media placements.
+
+<!-- timeline -->
 
 ## Timeline
 

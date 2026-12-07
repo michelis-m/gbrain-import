@@ -3,11 +3,14 @@ type: company
 title: Namzi Growing
 aliases:
   - namzigrowing.com
+subtype: company
 ---
 
 # Namzi Growing
 
 Growth and marketing agency in correspondence with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

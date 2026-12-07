@@ -3,11 +3,14 @@ type: company
 title: AppTweak
 aliases:
   - apptweak.com
+subtype: company
 ---
 
 # AppTweak
 
 App Store Optimization (ASO) platform used for the [[companies/qalzy]] mobile app.
+
+<!-- timeline -->
 
 ## Timeline
 

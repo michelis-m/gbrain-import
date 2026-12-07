@@ -20,6 +20,8 @@ UGC creator, mom of two, and wellness advocate specializing in GLP-1 maintenance
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-10-19](../emails/2026-10-19_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-19** — pitched [[people/michael-michelis]] for paid UGC video collaboration with Qalzy.

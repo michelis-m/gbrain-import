@@ -17,6 +17,8 @@ Team member at New Nutrition Business working under director Julian Mellentin, r
 - Requested a test unit of the Qalzy AI kitchen scale for hands-on evaluation by the New Nutrition Business research team.
 - Referenced in [Daily Email Summary: 2026-11-24](../emails/2026-11-24_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-24** — reached out to [[people/michael-michelis]] following up on Michael's dialogue with Julian Mellentin regarding Qalzy's positioning as the "OURA of nutrition tracking".

@@ -20,6 +20,8 @@ Food and wellness micro-influencer creating short-form video content focused on 
 - Referenced in [Qalzy Creator Partnerships: One2One Diabetes & Iyanah Lewis](../emails/2026-10-02_Influencer_Partnerships_One2One_and_Iyanah_Lewis)
 - Referenced in [Daily Email Summary: 2026-10-02](../emails/2026-10-02_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-02** — received an outreach proposal from [[people/michael-michelis]] offering $150 and a free Qalzy scale for 1 dedicated Reel and 60-day Meta ad usage.

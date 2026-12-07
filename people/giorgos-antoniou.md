@@ -14,6 +14,8 @@ title: Giorgos Antoniou
 - Friend of [[people/michael-michelis]].
 - On 2026-11-01, an automated call was placed to check if he was on his way to the tournament; call reached voicemail.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-01** — an automated call was placed to check if he was on his way to the tournament; call reached voicemail.

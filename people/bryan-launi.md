@@ -17,6 +17,8 @@ Director of Partnerships at Margen Media Group (representing Gadget Review, Mark
 ## Facts & Notes
 - On 2026-11-30, reached out to [[people/michael-michelis]] pitching CES 2027 promotional coverage and awards programs across Gadget Review, Homecrux, and Just a Pinch.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-30** — reached out to [[people/michael-michelis]] pitching CES 2027 promotional coverage and awards programs across Gadget Review, Homecrux, and Just a Pinch.

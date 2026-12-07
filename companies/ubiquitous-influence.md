@@ -3,11 +3,14 @@ type: company
 title: Ubiquitous
 aliases:
   - ubiquitousinfluence.com
+subtype: company
 ---
 
 # Ubiquitous
 
 Influencer marketing agency in correspondence with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

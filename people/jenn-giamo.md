@@ -57,6 +57,8 @@ Health and fitness creator and founder of a women's wellness group who partnered
 - Referenced in [Creator Operations: Jennifer Giamo Final Invoice Received](../emails/2026-11-22_Jenn_Giamo_Final_Invoice)
 - Referenced in [Daily Email Summary: 2026-11-22](../emails/2026-11-22_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-16** — accepted Qalzy's creator partnership offer: complimentary Qalzy smart scale ($199 value) + $175 flat fee in exchange for 1 dedicated Instagram Reel and 60-day Meta ad usage rights.

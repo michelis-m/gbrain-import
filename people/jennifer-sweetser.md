@@ -25,6 +25,8 @@ title: Jennifer Sweetser
 - Referenced in [Daily Email Summary: 2026-11-16](../emails/2026-11-16_daily_emails)
 - Referenced in [Jennifer Sweetser: Upfront Deposit Invoice Received ($87.50)](../emails/2026-11-16_Jennifer_Sweetser_Invoice_Received)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-05** — [[people/michael-michelis]] pitched a creator collaboration ($175 flat fee + complimentary $199 Qalzy smart scale for 1 dedicated educational Reel + 60-day paid usage rights via Meta Partnership Ad code).

@@ -19,6 +19,8 @@ Creative editor and video producer collaborating with [[companies/qalzy]] on mar
 - Referenced in [Micro-Influencer Outreach, Media & Creative Deliverables](../emails/2026-09-25-influencer-outreach-one2one-diabetes-and-podcast)
 - Referenced in [Daily Email Summary: 2026-09-25](../emails/2026-09-25_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-06-18** — submitted financial terms and video samples for Qalzy creative assets.

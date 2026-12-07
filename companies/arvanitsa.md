@@ -15,6 +15,8 @@ Greek restaurant / taverna (Αρβανίτσα).
 - Phone: `+306972831279`
 - Contact / Client: [[people/michael|Michael Michelis]]
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-13** — Entity profile for Arvanitsa recorded in GBrain.

@@ -3,11 +3,14 @@ type: company
 title: LinkedIn
 aliases:
   - linkedin.com
+subtype: company
 ---
 
 # LinkedIn
 
 Professional networking and hiring platform used by [[companies/qalzy]] and [[people/michael-michelis]].
+
+<!-- timeline -->
 
 ## Timeline
 

@@ -22,6 +22,8 @@ Production and guest coordinator for the Australian-based Revital Health Podcast
 - Referenced in [Revital Health Podcast: Guest Appearance Proposal & Sponsorship Terms](../emails/2026-10-17_Revital_Health_Podcast_Guest_Proposal)
 - Referenced in [Daily Email Summary: 2026-10-17](../emails/2026-10-17_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-17** — responded to [[people/michael-michelis]]'s pitch regarding the Qalzy AI kitchen scale ("OURA of nutrition tracking").

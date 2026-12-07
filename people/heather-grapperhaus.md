@@ -25,6 +25,8 @@ title: Heather Grapperhaus
 - On 2026-12-05, checked in to report her hard cast comes off Monday, December 7, praised the scale from informal use, and asked what to focus on next week to get content moving.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-05** — reviewed and accepted Qalzy's paid collaboration agreement to produce an educational Reel showcasing meal prep and macro tracking with the Qalzy AI scale.

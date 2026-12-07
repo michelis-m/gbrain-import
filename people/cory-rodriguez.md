@@ -19,6 +19,8 @@ Major health and wellness influencer and creator of Peak Health, a curated welln
 - Partnership model operates on a performance-based transaction fee upon verified sales with zero upfront costs.
 - Scheduled an introductory strategy call (*"Peak Intro New - Michael Michelis from Qalzy and Cory"*) for Thursday, November 12, 2026 at 2:30 PM – 2:45 PM GMT+2.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-11** — reached out to [[people/michael-michelis]] following an Instagram connection to propose featuring Qalzy on the Peak Health marketplace.

@@ -28,6 +28,8 @@ User-generated content (UGC) creator and health/fitness influencer partnering wi
 - Referenced in [Creator Partnerships: Mel Chiappone Collaboration Terms & Retention](../emails/2026-10-22_Creator_Partnership_Mel_Chiappone_Agreement)
 - Referenced in [Daily Email Summary: 2026-10-22](../emails/2026-10-22_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-22** — agreed to collaborate with Qalzy following outreach from [[people/michael-michelis]].

@@ -19,6 +19,8 @@ title: Ryan Estes
 - Referenced in [Micro-Influencer Outreach, Media & Creative Deliverables](../emails/2026-09-25-influencer-outreach-one2one-diabetes-and-podcast)
 - Referenced in [Daily Email Summary: 2026-09-25](../emails/2026-09-25_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-13** — **Context:** Interviewed [[people/kostas-koukoravas]] on the AI for Founders podcast regarding Qalzy's AI kitchen scale, US patent, and launch. Received scale discount code KOSTAS20 from Kostas on 2026-09-13.

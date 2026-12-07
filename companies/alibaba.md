@@ -5,11 +5,14 @@ aliases:
   - alibaba.com
   - service.alibaba.com
   - feedback@service.alibaba.com
+subtype: company
 ---
 
 # Alibaba
 
 B2B wholesale and supplier sourcing marketplace used by [[companies/qalzy]] for hardware, packaging, and component procurement.
+
+<!-- timeline -->
 
 ## Timeline
 

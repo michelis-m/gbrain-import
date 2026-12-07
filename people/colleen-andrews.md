@@ -16,6 +16,8 @@ title: Colleen Andrews
   - Email: crandrews80@gmail.com
 - Partnering on dedicated video creative demonstrating the Qalzy AI kitchen scale.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-06** — reviewed Qalzy's collaboration agreement doc (`Qalzy_Influencer_Content_Creator_Colleen_Andrews.docx`) and populated her details:

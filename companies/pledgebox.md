@@ -4,11 +4,14 @@ title: PledgeBox
 aliases:
   - pledgebox.com
   - survey.pledgebox.com
+subtype: company
 ---
 
 # PledgeBox
 
 Crowdfunding pledge manager and backer survey platform used for [[companies/qalzy]] Kickstarter fulfillment.
+
+<!-- timeline -->
 
 ## Timeline
 

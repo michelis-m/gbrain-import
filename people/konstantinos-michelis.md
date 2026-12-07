@@ -24,6 +24,8 @@ Father of [[people/michael|Michael Michelis]].
 - [[people/ilda-prifti]]
 - [[people/liam]]
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-08** — Entity profile for Konstantinos Michelis recorded in GBrain.

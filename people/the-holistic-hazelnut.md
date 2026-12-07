@@ -22,6 +22,8 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - On 2026-12-01, [[people/michael-michelis]] added that explicit exclusion under Campaign-Specific Terms (confirming Qalzy can share the original YouTube link) and requested her full address, phone number, and $100 deposit invoice upon signing.
 - On 2026-12-02, confirmed everything looks great in the revised contract and will send the signed agreement, shipping details, and $100 deposit (+ PayPal fees) invoice within 1 to 2 days after returning from Chicago.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-26** — accepted Qalzy's partnership offer: $200 flat fee, a complimentary Qalzy smart scale unit, and tracked affiliate commission via Shopify Collabs for a dedicated YouTube video.

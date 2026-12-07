@@ -4,11 +4,14 @@ title: Warmup Inbox
 aliases:
   - warmupinbox.com
   - mail.warmupinbox.com
+subtype: company
 ---
 
 # Warmup Inbox
 
 Email deliverability and domain warmup tool used for [[companies/qalzy]] outreach domains.
+
+<!-- timeline -->
 
 ## Timeline
 

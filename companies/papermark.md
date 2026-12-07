@@ -6,11 +6,14 @@ aliases:
   - papermark.com
   - system@papermark.io
   - system@papermark.com
+subtype: company
 ---
 
 # Papermark
 
 Document sharing and pitch deck analytics platform used by [[companies/qalzy]] for investor and partner materials.
+
+<!-- timeline -->
 
 ## Timeline
 

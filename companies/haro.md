@@ -5,11 +5,14 @@ aliases:
   - Help a Reporter Out
   - helpareporter.com
   - haro@helpareporter.com
+subtype: company
 ---
 
 # HARO
 
 Journalist query and PR outreach platform used by [[companies/qalzy]] and [[people/michael-michelis]] for media pitches.
+
+<!-- timeline -->
 
 ## Timeline
 

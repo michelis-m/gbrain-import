@@ -36,6 +36,8 @@ Chief of Staff at OpenBorder assisting executive leadership ([[people/richard-ho
 - Referenced in [Daily Email Summary: 2026-10-06](../emails/2026-10-06_daily_emails)
 - Referenced in [Logistics & Supply Chain: Portless Invoices, Kickstarter Import 10 & Customs Delivery](../emails/2026-10-06_Portless_Invoices_and_Delivery_Fulfillment)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-18** — responded to [[people/kostas-koukoravas]] regarding disputed tariff double-charges on August 2026 Invoice 5091.

@@ -24,6 +24,8 @@ Canadian outdoor and food creator sharing realistic home cooking, wild game harv
 - Demonstrated product conversion track record with kitchen/cooking equipment (e.g. Meatdryer hook kit reel).
 - On 2026-11-25, gently followed up with [[people/michael-michelis]] regarding her partnership pitch and media kit, highlighting recent performance metrics (23k+ followers, 4.78M 90-day Instagram views, recent cooking reel driving 20k+ views and direct kit sales). Requested guidance on the appropriate marketing contact for creator collaborations.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-19** — submitted an inbound partnership inquiry to [[people/michael-michelis]] pitching a paid collaboration.

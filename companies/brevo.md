@@ -6,11 +6,14 @@ aliases:
   - contact@t.brevo.com
   - brevo.com
   - Sendinblue
+subtype: company
 ---
 
 # Brevo
 
 Email marketing and transactional messaging platform previously used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

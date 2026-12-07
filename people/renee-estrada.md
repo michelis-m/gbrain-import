@@ -22,6 +22,8 @@ UGC content creator collaborating with Qalzy on video assets for social advertis
 - Referenced in [Creator Operations: Lisa Moskovitz Logistics & Rogue Partnership Terms](../emails/2026-11-18_Influencer_Partnerships_Lisa_Moskovitz_and_Rogue)
 - Referenced in [Daily Email Summary: 2026-11-18](../emails/2026-11-18_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-18** — delivered an updated video asset for Qalzy via an iCloud shared album link.

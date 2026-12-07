@@ -4,11 +4,14 @@ title: Global Sources
 aliases:
   - globalsources.com
   - service@globalsources.com
+subtype: company
 ---
 
 # Global Sources
 
 B2B sourcing platform and trade show organizer used by [[companies/qalzy]] for hardware supplier discovery.
+
+<!-- timeline -->
 
 ## Timeline
 

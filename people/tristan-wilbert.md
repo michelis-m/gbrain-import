@@ -44,6 +44,8 @@ title: Tristan Wilbert
 - Referenced in [Daily Email Summary: 2026-10-03](../emails/2026-10-03_daily_emails)
 - Referenced in [Agency Operations: Namzi Creator Contract Enforcement & SPG Invoice Reconciliation](../emails/2026-10-05_Namzi_and_SPG_Operations)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-08-25** — Sent the initial contract and setup fee payment link ($2,000 paid on 2026-08-25).

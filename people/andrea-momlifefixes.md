@@ -17,6 +17,8 @@ Instagram creator collaborating with Qalzy on a gifted-scale + affiliate basis.
 - On 2026-12-01, Michael sent her the Master Agreement & Campaign Schedule: complimentary Qalzy scale ($199 value), 10% Shopify Collabs affiliate commission + 10% audience discount code, 1 dedicated vertical Reel & raw footage within 7–10 days of delivery, 60-day paid media usage (covering both Reel and raw footage), perpetual worldwide organic usage, 12-month minimum live period, 2 revision rounds, and 6-month category exclusivity.
 - Awaiting her phone number and signed agreement before shipping to Boca Raton, FL.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-12-01** — Michael sent her the Master Agreement & Campaign Schedule: complimentary Qalzy scale ($199 value), 10% Shopify Collabs affiliate commission + 10% audience discount code, 1 dedicated vertical Reel & raw footage within...

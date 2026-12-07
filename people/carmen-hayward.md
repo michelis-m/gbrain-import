@@ -27,6 +27,8 @@ Nutrition and fitness coach specializing in metabolic health, portion awareness,
 - Referenced in [Qalzy Influencer Partnerships: One2One Diabetes Payment & Fit with Yasmin Invoice](../emails/2026-10-05_Influencer_Partnerships_One2One_Diabetes_and_Fit_with_Yasmin)
 - Referenced in [Creator Operations: Carmen Hayward Contract Terms & Outbound Outreach](../emails/2026-10-06_Influencer_Outreach_and_Carmen_Hayward_Terms)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-24** — received a paid partnership outreach from [[people/michael-michelis]].

@@ -19,6 +19,8 @@ title: Reema Mishra
 - Referenced in [Daily Email Summary: 2026-11-17](../emails/2026-11-17_daily_emails)
 - Referenced in [VJM Global: US Entity Structuring & Expansion Proposal](../emails/2026-11-17_VJM_Global_US_Entity_Structuring_Quote)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-17** — sent a formal corporate advisory proposal to [[people/kostas-koukoravas]] following an intro meeting on 10 November 2026.

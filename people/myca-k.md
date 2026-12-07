@@ -22,6 +22,8 @@ UGC creator commissioned by [[people/michael-michelis]] for [[companies/qalzy]] 
 - Referenced in [Fiverr UGC Creator: Myca K Submits Revised Video](../emails/2026-09-12-fiverr-myca-k-revised-ugc-video)
 - Referenced in [Daily Email Summary: 2026-09-21](../emails/2026-09-21_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-10** — Delivered completed UGC video ad order on 2026-09-10 for review.

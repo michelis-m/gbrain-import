@@ -29,6 +29,8 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
   - Delivery SLA: First draft within 5–7 business days of receiving the working scale, final brief, and deposit.
 - On 2026-11-30, digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-26** — contacted by [[people/michael-michelis]] regarding a YouTube creator collaboration.

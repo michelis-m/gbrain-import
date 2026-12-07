@@ -3,11 +3,14 @@ type: company
 title: Shopify
 aliases:
   - shopify.com
+subtype: company
 ---
 
 # Shopify
 
 E-commerce storefront and order management platform powering [[companies/qalzy]] direct-to-consumer sales.
+
+<!-- timeline -->
 
 ## Timeline
 

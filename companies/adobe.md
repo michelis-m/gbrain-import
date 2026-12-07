@@ -4,11 +4,14 @@ title: Adobe
 aliases:
   - adobesign.com
   - Adobe Acrobat Sign
+subtype: company
 ---
 
 # Adobe
 
 Document signing (Adobe Acrobat Sign) and creative software used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

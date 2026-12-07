@@ -3,11 +3,14 @@ type: company
 title: ZigZag Global
 aliases:
   - zigzag.global
+subtype: company
 ---
 
 # ZigZag Global
 
 International returns and reverse logistics provider in correspondence with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

@@ -26,6 +26,8 @@ ACE-certified private health coach based in Saratoga Springs and Manhattan, crea
 - Referenced in [Daily Email Summary: 2026-10-07](../emails/2026-10-07_daily_emails)
 - Referenced in [Daily Email Summary: 2026-10-12](../emails/2026-10-12_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-07** — responded to [[people/michael-michelis]]'s partnership outreach (offering a complimentary $199 Qalzy scale and $250 fee for an educational Reel with 60-day ad usage rights).

@@ -25,6 +25,8 @@ Solutions engineer at Redo focused on AI connector integrations, merchant MCP to
 - Referenced in [Daily Email Summary: 2026-11-03](../emails/2026-11-03_daily_emails)
 - Referenced in [Redo Connector: Reset Returns Tool Bug & AI Returns Workflow Feedback](../emails/2026-11-03_Redo_Connector_Reset_Returns_Tool_Bug)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-02** — reached out to [[people/kostas-koukoravas]] and [[people/michael-michelis]] seeking merchant feedback and use cases on the Redo MCP connector for AI-driven returns management.

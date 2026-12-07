@@ -6,11 +6,14 @@ aliases:
   - mail.instagram.com
   - Meta
   - Facebook
+subtype: company
 ---
 
 # Instagram
 
 Social media and advertising platform (Meta / Instagram) used by [[companies/qalzy]] and [[companies/montessorians]].
+
+<!-- timeline -->
 
 ## Timeline
 

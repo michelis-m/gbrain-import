@@ -14,6 +14,8 @@ Handling Creator Partnerships for Qalzy. Mentioned a package including 1 Reel an
 ## Facts
 - Works alongside Michaela Spinello.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-04** — Entity profile for Victoria Akinlade recorded in GBrain.

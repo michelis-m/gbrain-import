@@ -23,6 +23,8 @@ Fitness and nutrition creator partnering with Qalzy on paid Instagram content an
 - Referenced in [Creator Operations: Lisa Moskovitz Logistics & Rogue Partnership Terms](../emails/2026-11-18_Influencer_Partnerships_Lisa_Moskovitz_and_Rogue)
 - Referenced in [Daily Email Summary: 2026-11-18](../emails/2026-11-18_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-18** — accepted Qalzy's partnership offer of $175 fee plus complimentary scale. Proposed contractual terms including one edited vertical Instagram Reel (raw footage excluded), non-exclusive category rights, 12 months organic...

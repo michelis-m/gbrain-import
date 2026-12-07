@@ -26,6 +26,8 @@ Targeted influencer outreach by [[people/michael-michelis]] for Qalzy's diabetes
 - Referenced in [Creator Partnership Offer: Danica Collins (T1D Nutrition)](../emails/2026-10-24_Creator_Partnership_Danica_Collins)
 - Referenced in [Daily Email Summary: 2026-10-24](../emails/2026-10-24_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-23** — replied to Michael Michelis expressing genuine interest in partnering with Qalzy, noting alignment with helping the T1D community manage diabetes more easily.

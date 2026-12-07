@@ -17,6 +17,8 @@ subtype: company
 
 - Referenced in [TryAtria: MCP and API Metering & Pricing Update](../emails/2026-09-15-tryatria-mcp-and-api-pricing-change)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-15** — Referenced in TryAtria: MCP and API Metering & Pricing Update

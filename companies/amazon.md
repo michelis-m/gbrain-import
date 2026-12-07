@@ -3,11 +3,14 @@ type: company
 title: Amazon
 aliases:
   - amazon.com
+subtype: company
 ---
 
 # Amazon
 
 E-commerce marketplace and retail channel evaluated and used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

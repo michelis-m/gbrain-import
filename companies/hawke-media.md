@@ -3,11 +3,14 @@ type: company
 title: Hawke Media
 aliases:
   - hawkemedia.com
+subtype: company
 ---
 
 # Hawke Media
 
 Digital marketing agency in correspondence with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

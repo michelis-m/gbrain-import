@@ -21,6 +21,8 @@ Support representative at Portless assisting [[companies/qalzy]] with order deli
 - Referenced in [Portless Operations: Order PBID007833566-1 Reshipment & Gustaf Lundgren Customs Clearance](../emails/2026-10-30_Portless_Reshipment_and_Customs_Clearance_Orders)
 - Referenced in [Daily Email Summary: 2026-10-30](../emails/2026-10-30_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-29** — officially confirmed order `PBID007833566-1` as lost in transit after 5 weeks without tracking updates and advised filing for 100% merchant reimbursement.

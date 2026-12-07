@@ -4,11 +4,14 @@ title: Group Leads
 aliases:
   - groupleads.net
   - support@groupleads.net
+subtype: company
 ---
 
 # Group Leads
 
 Facebook Group lead capture tool used by [[people/michael-michelis]] for the [[companies/qalzy]] low-calorie recipes community.
+
+<!-- timeline -->
 
 ## Timeline
 

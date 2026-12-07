@@ -21,6 +21,8 @@ title: Amber Reitter
 - Referenced in [Amber Reitter Signed Agreement](../emails/2026-11-23_Amber_Reitter_Signed_Agreement)
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-19** — reviewed the collaboration agreement (`Qalzy_Influencer_Content_Creator_Amber_Reitter.docx`) and requested final terms adjustments before signing:

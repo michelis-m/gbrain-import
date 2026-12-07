@@ -3,11 +3,14 @@ type: company
 title: Taxually
 aliases:
   - taxually.com
+subtype: company
 ---
 
 # Taxually
 
 EU/international VAT registration and tax compliance provider corresponding with [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

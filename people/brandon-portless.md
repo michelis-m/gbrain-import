@@ -22,6 +22,8 @@ Support operations specialist at [[companies/portless]] managing customer delive
 - Referenced in [Portless Logistics: Orders PBID007759812 & PBID007833421 Delivery Issues](../emails/2026-11-02_Portless_Orders_Delivery_Issues_Action_Required)
 - Referenced in [Daily Email Summary: 2026-11-02](../emails/2026-11-02_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-02** — notified [[companies/qalzy]] regarding two orders returned to the Shenzhen warehouse requiring redelivery action:

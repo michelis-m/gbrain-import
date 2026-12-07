@@ -21,6 +21,8 @@ UK food and cooking appliance creator contacted by [[people/michael-michelis]] f
   - Complete editorial freedom to express honest opinions (positive or negative).
   - Clarified retention of review unit.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-26** — contacted by [[people/michael-michelis]] with an initial partnership offer ($200 fee + complimentary Qalzy scale + affiliate commission).

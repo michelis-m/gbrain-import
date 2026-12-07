@@ -18,6 +18,8 @@ Senior logistics executive at SEKO Logistics handling global eCommerce fulfillme
 - On 2026-11-18, reached out to [[people/michael-michelis]] following up on Qalzy's 3PL warehouse search.
 - On 2026-11-19, [[people/michael-michelis]] replied proposing a quick call to catch up on warehousing options.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-18** — reached out to [[people/michael-michelis]] following up on Qalzy's 3PL warehouse search.

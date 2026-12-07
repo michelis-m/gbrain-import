@@ -28,6 +28,8 @@ Co-founder at Familink, a South Korean distribution and brand incubation agency 
 - Referenced in [Familink: Co-founder Tim Jung South Korea Distribution Outreach](../emails/2026-10-23_Familink_Tim_Jung_South_Korea_Distribution)
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-23** — reached out to [[people/michael-michelis]] to propose an exclusive distribution partnership for the Qalzy AI scale in South Korea.

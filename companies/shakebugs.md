@@ -4,11 +4,14 @@ title: Shake
 aliases:
   - shakebugs.com
   - friends@shakebugs.com
+subtype: company
 ---
 
 # Shake
 
 Mobile bug and crash reporting tool used by [[companies/qalzy]] app engineering.
+
+<!-- timeline -->
 
 ## Timeline
 

@@ -4,11 +4,14 @@ title: Mixpanel
 aliases:
   - mixpanel.com
   - support@mixpanel.com
+subtype: company
 ---
 
 # Mixpanel
 
 Product analytics platform used by [[companies/qalzy]] to track mobile app and funnel events.
+
+<!-- timeline -->
 
 ## Timeline
 

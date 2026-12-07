@@ -23,6 +23,8 @@ Founder of Greenspan Consulting and FULLCIRCLE ("Make Health Social"), providing
 - Referenced in [Daily Email Summary: 2026-09-29](../emails/2026-09-29_daily_emails)
 - Referenced in [Sean Greenspan JJ Virgin & Podcast Follow-Up](../emails/2026-09-29-sean-greenspan-jj-virgin-podcast-followup)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-08** — Followed up with Michael Michelis on 2026-09-08 to reschedule an intro discovery call on podcast advertising and social ad synergy via [Calendly](https://calendly.com/greenspanconsulting/greenspan-consulting-discovery...

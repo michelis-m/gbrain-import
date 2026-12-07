@@ -28,6 +28,8 @@ Prominent biohacking, longevity, and metabolic health podcaster (460+ episodes, 
 - Referenced in [Daily Email Summary: 2026-10-05](../emails/2026-10-05_daily_emails)
 - Referenced in [Daily Email Summary: 2026-10-23](../emails/2026-10-23_daily_emails)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-10-05** — responded to Michael's podcast guest pitch expressing interest in learning about the technology but requiring firsthand experience with the scale before committing to a recording.

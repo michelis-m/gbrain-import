@@ -3,11 +3,14 @@ type: company
 title: Semrush
 aliases:
   - semrush.com
+subtype: company
 ---
 
 # Semrush
 
 SEO and social media marketing platform used by [[companies/qalzy]].
+
+<!-- timeline -->
 
 ## Timeline
 

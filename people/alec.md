@@ -20,6 +20,8 @@ aliases:
 - Referenced in [Daily Email Summary: 2026-09-05](../emails/2026-09-05_daily_emails)
 - Referenced in [Redo Refulfillment Enabled & EU RTS Warehouse Address Confirmed](../emails/2026-09-05-redo-refulfillment-enabled-and-rts-address)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-05** — resolved a month-long blocking issue where returned inventory was not appearing in Shopify and could not be reshipped. Identified that "Refulfillment" was never enabled on Qalzy's account during initial onboarding.

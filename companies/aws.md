@@ -5,11 +5,14 @@ aliases:
   - AWS
   - aws.com
   - health@aws.com
+subtype: company
 ---
 
 # Amazon Web Services
 
 Cloud infrastructure provider used by [[companies/qalzy]] and [[companies/intelistyle]].
+
+<!-- timeline -->
 
 ## Timeline
 

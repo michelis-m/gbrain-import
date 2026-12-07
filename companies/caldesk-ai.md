@@ -16,6 +16,8 @@ subtype: company
 ## Referenced by
 - Referenced in [CalDesk AI: Photo Food Logging Partnership Inquiry](../emails/2026-09-20-caldesk-ai-photo-logging-partnership-inquiry)
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-09-20** — Referenced in CalDesk AI: Photo Food Logging Partnership Inquiry

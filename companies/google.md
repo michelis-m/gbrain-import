@@ -6,11 +6,14 @@ aliases:
   - Google Play
   - Google Ads
   - Google Workspace
+subtype: company
 ---
 
 # Google
 
 Cloud, advertising (Google Ads), app distribution (Google Play), and Workspace provider for [[companies/qalzy]] and [[companies/montessorians]].
+
+<!-- timeline -->
 
 ## Timeline
 

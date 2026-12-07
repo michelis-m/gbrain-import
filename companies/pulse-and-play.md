@@ -4,11 +4,14 @@ title: Pulse & Play
 aliases:
   - pulseplay.gr
   - info@pulseplay.gr
+subtype: company
 ---
 
 # Pulse & Play
 
 Educational and consulting support provider corresponding with [[companies/montessorians]].
+
+<!-- timeline -->
 
 ## Timeline
 

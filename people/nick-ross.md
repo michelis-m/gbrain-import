@@ -14,6 +14,8 @@ title: Nick Ross
 - On 2026-11-09, responded affirmatively to [[people/michael-michelis]]'s media pitch ("That would be good, actually. Yes please."), accepting an offer to receive a Qalzy AI scale unit for hardware testing and product review.
 - Awaiting postal delivery address collection and unit dispatch.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-09** — responded affirmatively to [[people/michael-michelis]]'s media pitch ("That would be good, actually. Yes please."), accepting an offer to receive a Qalzy AI scale unit for hardware testing and product review.

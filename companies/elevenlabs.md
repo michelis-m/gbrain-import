@@ -17,6 +17,8 @@ Voice AI and multimodal creative generation platform used for synthetic voiceove
 - **Flows Image & Video API:** Programmatic API for multimodal generative pipelines. Note: ByteDance Seedance video models (`bytedance-seedance-v2`, `bytedance-seedance-v2-fast`, `bytedance-seedance-v2.5`) require an Enterprise tier for API access.
 - **ElevenCreative:** Web platform allowing manual generation of video and audio assets, including Seedance video generation without enterprise API gating.
 
+<!-- timeline -->
+
 ## Timeline
 
 - **2026-11-01** — Entity profile for ElevenLabs recorded in GBrain.
