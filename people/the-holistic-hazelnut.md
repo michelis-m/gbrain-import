@@ -6,8 +6,11 @@ title: Jamie (The Holistic Hazelnut)
 # Jamie (The Holistic Hazelnut)
 
 **Role:** Nutritionist, Culinary Content Creator & YouTuber  
+**Full Name:** Jamie Bowden  
 **Channel:** The Holistic Hazelnut  
 **Email:** `theholistichazelnut@gmail.com`  
+**Phone:** `503-481-9190`  
+**Shipping Address:** `11050 SE 92nd Ct, Happy Valley, OR 97086`  
 
 ## Context
 Food and nutrition content creator specializing in healthy kitchen recipes and macro tracking.
@@ -21,6 +24,7 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - On 2026-11-30, confirmed [[people/michael-michelis]]'s edits in the Google Doc and requested explicitly specifying in the Campaign Schedule that no content licensing, paid media usage, whitelisting, or exclusivity is included (to override general clauses in the Master Agreement) before signing.
 - On 2026-12-01, [[people/michael-michelis]] added that explicit exclusion under Campaign-Specific Terms (confirming Qalzy can share the original YouTube link) and requested her full address, phone number, and $100 deposit invoice upon signing.
 - On 2026-12-02, confirmed everything looks great in the revised contract and will send the signed agreement, shipping details, and $100 deposit (+ PayPal fees) invoice within 1 to 2 days after returning from Chicago.
+- On 2026-12-10, returned the signed agreement, sent PayPal Invoice #0005 for $105.77 USD (50% upfront payment + processing fees), and provided her shipping address (`11050 SE 92nd Ct, Happy Valley, OR 97086`) and phone (`503-481-9190`). Noted she will be traveling January 6 to 10 and requested a countersigned copy of the agreement.
 
 <!-- timeline -->
 
