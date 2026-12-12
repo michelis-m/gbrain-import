@@ -25,3 +25,4 @@ US patent practitioner engaged by [[companies/qalzy]] via Upwork to handle repre
 - On 2026-12-05, submitted work for approval on Upwork Milestone 2 ("PCT") noting *"PCT POA docs have been submitted."* Also sent two Upwork messages requiring review.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
 - On 2026-12-10, Upwork contract milestones were updated to add Milestone 3 ("Priority Claim", $400.00) as a safety measure ahead of the PCT priority claim deadline while the Power of Attorney transfer from Sam Pierce processes. Sent 4 Upwork messages between 17:30 and 18:15 UTC requiring review.
+- On 2026-12-11, sent another unread Upwork message (18:15 UTC) requiring review on the patent priority claim contract.

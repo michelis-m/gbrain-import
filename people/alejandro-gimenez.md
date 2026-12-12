@@ -29,6 +29,7 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
   - Delivery SLA: First draft within 5–7 business days of receiving the working scale, final brief, and deposit.
 - On 2026-11-30, digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.
 - On 2026-12-10, confirmed he is working on the video today and will send the watermarked draft by Friday, December 11, 2026.
+- On 2026-12-11, delivered watermarked drafts (one dedicated YouTube video, one IG/FB Reel with Meta ads enabled, and thumbnail) and requested Qalzy's official Meta and YouTube channels. After [[people/michael-michelis]] left revision comments in Google Drive, pushed back strongly, stating the requested edits require significant reshooting and feel like too much for a $300 fee (vs. his $450 starting rate) across two deliverables. Ended with "I'll see what I can do."
 
 <!-- timeline -->
 
