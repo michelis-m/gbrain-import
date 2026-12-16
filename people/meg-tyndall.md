@@ -13,3 +13,4 @@ title: Meg Tyndall
 
 ## History
 - **2026-12-06:** Accepted Google Calendar invitation for a CES 2027 press booth demo with [[people/michael-michelis]] and [[people/kostas-koukoravas]] on **Friday, January 8, 2027, 11:00 AM to 11:30 AM PT** at Qalzy Booth #61855, Eureka Park, Venetian Expo.
+- **2026-12-15:** Declined the Friday, January 8, 2027 (11:00 to 11:30 AM PT) CES Press calendar invitation (via `sunsetviewmeg@gmail.com`). Follow-up needed if rescheduling is desired.
