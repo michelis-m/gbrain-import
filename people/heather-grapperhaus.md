@@ -23,7 +23,8 @@ title: Heather Grapperhaus
 
 - On 2026-11-19, confirmed retrieving the scale from her mail locker, but informed Michael that she fractured her left wrist and is in a hard cast for ~4 weeks. [[people/michael-michelis]] agreed to pause filming until she recovers.
 - On 2026-12-05, checked in to report her hard cast comes off Monday, December 7, praised the scale from informal use, and asked what to focus on next week to get content moving.
-- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
+- On 2026-12-16, held a 10-minute creative briefing call with [[people/michael-michelis]] (listed as "Heather Renee"). Shared that she is vegetarian with ~14,000 followers (~98% male, working to grow her female audience), loved the Qalzy scale, and had a major "aha" moment discovering Vitamin D and Vitamin C deficiencies. Suggested adding an app goal for "maintain weight / build muscle (increase protein)". Confirmed 60-day paid partnership ad terms (1 Reel + raw footage), plans to film over the weekend of Dec 19 to 20, 2026, and received top-performing Meta Ad Library creator ad links from Michael by email after the call.
+- Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails) and [Heather Grapperhaus Creator Content Briefing](../meetings/2026-12-16_Heather_Grapperhaus_Creator_Content_Briefing)
 
 <!-- timeline -->
 
