@@ -31,6 +31,7 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
 - On 2026-12-10, confirmed he is working on the video today and will send the watermarked draft by Friday, December 11, 2026.
 - On 2026-12-11, delivered watermarked drafts (one dedicated YouTube video, one IG/FB Reel with Meta ads enabled, and thumbnail) and requested Qalzy's official Meta and YouTube channels. After [[people/michael-michelis]] left revision comments in Google Drive, pushed back strongly, stating the requested edits require significant reshooting and feel like too much for a $300 fee (vs. his $450 starting rate) across two deliverables. Ended with "I'll see what I can do."
 - On 2026-12-14 (late evening UTC / Dec 15 EET), delivered the revised video via WeTransfer (`https://we.tl/t-CMaV7cB3W3WQctmo`) with a larger text overlay and sound pointing to the button ("Live Scan Button also shows calories directly on the scale") following Michael's request to fix "Barcode Button." Waiting for the remaining 50% payment ($150) before releasing/proceeding.
+- On 2026-12-18, [[people/kostas-koukoravas]] paid the remaining balance and [[people/michael-michelis]] confirmed payment. Alejandro confirmed he is posting on Dec 18 or Dec 19, will send the links, and has Meta Partnership Ads enabled.
 
 <!-- timeline -->
 
