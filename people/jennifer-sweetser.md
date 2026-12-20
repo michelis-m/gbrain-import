@@ -20,6 +20,7 @@ title: Jennifer Sweetser
 
 - On 2026-11-17, confirmed receipt of the upfront 50% payment (7.50) from [[people/michael-michelis]] and confirmed she is keeping an eye out for the scale delivery.
 - On 2026-11-25, confirmed delivery of the Qalzy smart scale (*"Yes! I picked up the box from the mailroom this morning. I will be working on content :)"*). [[people/michael-michelis]] asked for her planned content angle to ensure brand alignment, and Jennifer agreed to review and share details.
+- On 2026-12-19, confirmed she accepted the Meta Partnership Ad request and will post her approved video and tag `@getqalzy` this weekend (Dec 19 to 20). Praised the scale (*"This is a great scale! Amazing creation"*) and expressed interest in collaborating again.
 
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-11-16](../emails/2026-11-16_daily_emails)
