@@ -23,6 +23,7 @@ aliases:
 - AI fashion personalization and automated styling technology company powering retail features like "Shop the Look", category mapping, and automated outfit generation.
 - Clients & Pipeline include Guest, Cuba, and Funky Buddha.
 - Operates alongside [[companies/qalzy]] as the founders' parallel business entity.
+- **2026-12-22 Status Update:** Following Guess's decision to cancel its contract effective end of December 2026, [[people/kostas-koukoravas]] and [[people/michael-michelis]] formally informed [[people/john-karunungan]] that Intelistyle is no longer viable and will close down and enter administration after year-end (after roughly 8 to 10 years of operations).
 
 ## Referenced by
 

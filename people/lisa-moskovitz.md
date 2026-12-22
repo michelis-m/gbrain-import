@@ -28,6 +28,7 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - On 2026-12-11, following Michael's approval of her original script, clarified she meant revisions ("Yes, revisions.") when asking how many edits/revisions are included before submitting her Reel.
 - On 2026-12-18, submitted her first draft video to [[people/michael-michelis]], asking to verify pronunciation of "Qalzy" and offering to film a product demonstration or add extra talking points. On 2026-12-19, Michael forwarded it to [[people/kostas-koukoravas]] noting he likes it and plans to request a demo clip.
 - On 2026-12-21, [[people/michael-michelis]] approved her draft and asked her to film a short meal demo (tare, Live Scan, screen closeup); Lisa confirmed she will film it separately and edit it into the clip, which Michael approved.
+- On 2026-12-22, emailed [[people/michael-michelis]] reporting trouble pairing the Qalzy scale with her phone so it displays calories and macros (app is not finding the device after following the guide) and requested troubleshooting tips.
 
 <!-- timeline -->
 
@@ -36,3 +37,4 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - **2026-11-16** — [[people/michael-michelis]] emailed Lisa the official Qalzy influencer/practitioner partnership agreement for review and signature.
 - **2026-11-17** — returned the executed Qalzy influencer/practitioner partnership agreement signed.
 - **2026-11-18** — agreed to PayPal for upfront payment, submitted invoice for the initial 50% retainer, and provided shipping address (9 Hilltop Drive, N. Caldwell NJ 07006, 732-598-7221) for scale delivery.
+- **2026-12-22** — Reported scale-to-phone pairing issue while preparing to film the Qalzy meal demo clip and requested troubleshooting tips.
