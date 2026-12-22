@@ -1,0 +1,74 @@
+---
+type: note
+title: raw 2026 12 21 SPG x Qalzy Account Handover and Creative Quality
+date: '2026-12-21'
+---
+
+00:00:00 - Katie Milne
+      I was going to say that was the speed of light.
+  00:00:02 - Konstantinos Koukoravas
+      Yeah.
+  00:00:03 - Katie Milne
+      Um, cool. Sorry, go on.
+  00:00:07 - Konstantinos Koukoravas
+      You guys are making the time. I don't know if you're, if you're off these days or, or if you're still working, but.
+  00:00:11 - Katie Milne
+      I'm still working, still working. It's not the, uh, it's not the Christmas break just yet, but, um, yeah, I think the bank holidays this year cause it to be pretty short and pretty short, don't they? So it's, um, but yeah, no, we're still in until Wednesday, so everyone's still around.
+  00:00:27 - Konstantinos Koukoravas
+      And you're off next week?
+  00:00:29 - Katie Milne
+      We are in in between Christmas and New Year. So, we essentially close for the bank holidays.
+  00:00:34 - Konstantinos Koukoravas
+      Oh, wow. Okay, okay. There's a lot of companies close for that, that gap in the middle.
+  00:00:40 - Katie Milne
+      Yeah, they do. I mean, to be honest, you know, it's, it's dependent, isn't it? A lot of clients are away or, um, they might not be around as much, but what we do, we still need to be there, so.
+  00:00:50 - Konstantinos Koukoravas
+      Yeah, and I guess, you know, it's, it's, it's peak season, um, for anyone in e-commerce, so.
+  00:00:56 - Katie Milne
+      Yeah, it is, and, and the thing is, you know, we've got, as you know, we've got quite a lot of health and wellness brands and that sort of thing, and January is the biggest time, so the more prep you can do now, the better.
+  00:01:07 - Konstantinos Koukoravas
+      Good plan.
+  00:01:08 - Katie Milne
+      So, yep, so, no, people still around, but it's the way the bank holidays fall this year, with Christmas being on a weekend, you sort of end up getting a few extra days, don't you, so, um, but yeah, I just wanted to jump on, obviously, um, Charlie forwarded on your email. Um, after you found out that Hussain was obviously going to be leaving us in January. Um, completely appreciate what you're saying in your email. Um, so I just wanted us to discuss it and discuss some options, really, because I know obviously you say you feel like ultimately what is the... What are you going to gain from spending more time with him if you could be getting up to speed with somebody else or however you feel about it?
+  00:01:47 - Konstantinos Koukoravas
+      I enjoy spending time with Hussain. I think he's, he's absolutely great. Um, I think it's more that I'm worried about because obviously, uh, Sol left as well. And to be honest, I don't think we ever, even with Sol, I don't think we ever kind of got that creative process, um, working perfectly. Uh, but then Sol left and the process that we almost had working. I think it's completely disintegrated, um, with, um, whoever's picking this up. I guess Hussain mentioned that you're working with some contractors. So, um, yeah, I mean, the quality of the creatives that we've been getting after that have not been great. There's a lot of elementary mistakes.    Um, and I know that, um, Hussain is spending a lot of time himself trying to catch mistakes before they get to us, because there are some obvious ones that do not need our feedback.    Uh, but, so, yeah, I wanna, I wanna touch base on the creatives and understand. And if any new person is joining the team. So, um, you know, I do wanna catch up with them and make sure we're, we're onboarded properly and we, we agree on the process. And, and then the second bit is obviously with, uh, Hussain leaving. Um, I wanna understand who's the new person? When are we starting? I must say, I really liked Hussain, so. A key thing for us would be that we, we get someone that is, is senior, because since Sol left, it feels like, you know, somebody who's not a senior has taken that over. And that's not great.    And that's not great. Um, so yeah, I want to make sure that they're, they're, um, they're good and they're up to speed with the account. And I know that Hussain has been kind of going a little bit above and beyond in terms of helping us with, um, landing pages and all of that and, you know, some copy for the landing pages. So, um, yeah, I, I, I saw a lot of value in that. So I thought it'd be good for, um, yeah, the new person to, to do that as well.
+  00:03:43 - Katie Milne
+      Yeah, definitely. I mean, look, we can, so we've got another team in mind that you can, you'll obviously move to. Um, in terms of. The sort of things that you've said you've enjoyed from Hussain, they are standard practices, right, across all of our growth strategies. So, um, you know, when you do move to Sean, that's going to be your new, um, growth strategist. When you do move to him, um, he can do all of that as well. So, you know, he'll be advising on landing pages, that extra side of things. Because at the end of the day, they're growth strategists, not just, you know, media buyers. They're not just there to put the ads in. And they're there for the biggest.
+  00:04:17 - Konstantinos Koukoravas
+      Exactly, because the media buying is, is a small part, I think, of, of what we're doing, right, of what we expect you to do.
+  00:04:23 - Katie Milne
+      100%, and look, we're not, we're not ignorant to that either. So, um, yeah, with that, you'd move to Sean. Sean works with Shannon, who's one of our creative strategists, who works on some similar accounts. Um, she is the approach that you guys take and what you've enjoyed from Hussain on the creative, on a creative level, she takes a very similar approach. I actually manage all of the creative team, so they are my team.
+  00:04:46 - Konstantinos Koukoravas
+      Okay.
+  00:04:46 - Katie Milne
+      You have had a bit of a transitional period, I'll be completely honest with you, like you say. Um, we've just been through a bit of a hiring, like, just drive to get, you know, the right people on the right teams. Um, in terms of Shannon, though, she has been with Sean since the very beginning, since he started with us. Um, so, they work very well together. They have a very good relationship in terms of, you know, communicating performance, what, what they need more of. Shannon's also very, she can be quite direct to you guys in what she needs from you to get the, you know, the ball rolling and the needle moving. So, I do think it would be a really good fit.    Um, in terms of post Sean leaving, I think, obviously, like I say, it was, we, when I'm hiring for that team, you know, I've got to make sure I get the right people in, so it can take a little bit of time, um, and that might be why you felt that, that transitional period with the creative. However, um, I think with Shannon behind the, the helm, I think you'll, I think you'll notice that difference. Um, the thing with that is, we can, because I also appreciate, you know, you're going into January, we want to hit the, we want to hit the ground running. Um, Sean's off from, he's off this week and he's off next week.    Um, the little working days I have of them this next couple of weeks. Um, but he can take over from the 4th of Jan and as can Shannon. Shannon's in, so Shannon's not off or anything like that. So I can start getting Shannon up to speed with everything, make sure she's got everything she needs. It might even be that I put a bit of a handover together and send it over to you guys to say, you know, is there anything else you want added in here just so that she knows and her and Hussain can work on that next week.    It might even be that I put a bit of a handover together and send it over to you guys, say, you know, is there anything else you want added in here, just so that she knows, and her and her team can work on that next week. Um, but yeah, I mean, rest assured, listen, I think, you know, we'll make sure you move to the right place.    But yeah, I mean, rest assured, listen, I think, you know, we'll make sure you move to the right place. Um, it's also a very considered thing that we have to look at, you know, if we ever have to move clients around, um, because a lot of people leave, that happens. Um, but we do make sure we try and pair with, you know, people with similar experience or other of the similar level. Does that make sense?
+  00:06:52 - Konstantinos Koukoravas
+      Yeah, absolutely.    Okay, that's, that's good to hear. I mean, I wasn't aware that you're running the creative team, so, uh, good to know that. Um, so, since, since we're talking about that, I was wondering, um, what's the kind of process that you, you typically follow? Because we were trying to, we're trying to understand what that process is. I'm quite keen to give feedback on the creatives, or maybe just align on the strategy before we, we see the creatives. And that's the process that we were trying to put in place with Sean. Um, so, okay, you know, what, what kind of creatives are we missing? He made a nice matrix at some point that finally said, I'll start filling creatives here.    With different types of, um, ads and, you know, different angles. Um, and, you know, since, since Sean left, that kind of got lost. But I'm not really sure what our strategy is for the creatives. It's definitely good to kind of put that in place so that we know what's coming, you know, like for next week.    That's our goal. And, or, you know, for the next month, this is our goal. Roughly, you know.    That's what we're trying to do. This is the kind of content that we need. Um, and obviously, you know, us getting content, um, takes a little bit longer, um, because, uh, you know, you've got to work with creators, and now we've got quite a few creators, um, in place with scales, because we've got to send the product, and the product takes a couple of weeks to get there. Um, so, there's a gap there. Um, but now we do have creators, we do have some that we like as well, and we could ask for more videos. Um, so, yeah, it'd just be good to align with, you know, just make sure that that pipeline, um, works effectively. And, you know, obviously, we've got our opinions on what might be missing and what we want to try, so it'd be good to see those woven into the wider plan.    Um, so, yeah, I think that's, that's the kind of one aspect of what we're missing now. And obviously, the other one is the quality of the last few weeks that we've talked about.
+  00:08:44 - Katie Milne
+      Okay, cool. Um, what I can do is I'll speak to Shannon today, bring her up to speed on the situation where we're at. Um, she is very much a, she likes a good matrix. She likes you to know what's coming and why. Um, and like I say, she's not afraid to be demanding of what she needs, but she'll make sure, I can make sure she does that within timeframes that are realistic for you guys as well, because like you say, it's not an instant thing, right? So, um, I can bring her up to speed on that. I imagine over this week and next, she can put together a bit of a strategy for January for you, just to say, this is what I plan on doing. This is what I need from you to do it. I've had a look at your current content.    And then that can obviously dispel any questions that she's got before we actually need to hit the ground running. So I can catch up with her on that. Um, quality wise for the last couple of weeks, has it been last week or in the immediate, is it, is that resolved, do you feel, or are the batches still not where you want them to be?
+  00:09:42 - Konstantinos Koukoravas
+      It means I've been away for a couple of weeks. Michael has been a bit more involved.
+  00:09:47 - Michael Michelis (Qalzy)
+      Well, when was the, um, you mean the last, the ones that we got this weekend?
+  00:09:52 - Katie Milne
+      Yes, if that's when they were delivered, yeah.
+  00:09:56 - Michael Michelis (Qalzy)
+      I think, I think, yeah, the, the, basing and critical mistakes weren't there that we were seeing earlier. Um, but Hussain also told us that he looked at them first. I don't know if he caught anything.
+  00:10:09 - Katie Milne
+      Yeah.
+  00:10:09 - Michael Michelis (Qalzy)
+      I don't know if you've spoken with him. But, um, yeah, I mean, the ones that we showed over the weekend were, were better.
+  00:10:17 - Katie Milne
+      Cool. Yeah.    Obviously, the way that, the way that things work with me, if there is sort of a quality issue or anything like that, naturally with the way that we log our amends and things like that gets flagged to me. So that was flagged to me a couple of weeks ago. Internally, obviously, I've made sure that the steps have been put in place for that to improve. So if they have improved last week, you will still see that trajectory. They will still improve. Um, there is, we've got Hetti who is working with Hussain at the minute. Um, and she's over your creative while he's away this week. So I'll make sure, obviously, again, that what we put in place a couple of weeks ago for that to improve continues.    Um, and I'll make sure I've got eyes on them before they come to you guys as well, just so that in this interim period before Shannon comes on board, you're still getting that quality and that, that, you know, that level that you need. Um, but yeah, I can have eyes on that. We can set up a call for the week, months in the fourth for you to meet Sean. Um, probably not on the Monday because it's going to be like everyone's first day back at school, right? Um, so we will, whatever works for you that week, maybe the Tuesday or the Wednesday. Um, you can meet Sean, meet Shannon. But in the meantime, I'll catch up with Shannon today, get her on a bit of a strategy so we can get something to you this side of the new year, if that works.
+  00:11:30 - Konstantinos Koukoravas
+      Yeah, yeah, that works for me.
+  00:11:33 - Katie Milne
+      Perfect.    Well, if you need anything else from me in the meantime, if you've ever got anything on creative, anything like that, feel free to come to me. Um, but like I say, that's, head of delivery basically means that I oversee everything that goes out of the door and it needs to be at the, at the standard that we expect. So, um, yeah, anything that you've got on that or any questions you've got on process, anything like that, always feel free to drop me a line. I'm happy to, to jump on and, and clarify anything like that. Um, but yeah, I'll get things arranged outside. We'll get a handover call booked in and we'll go from there.
+  00:12:04 - Konstantinos Koukoravas
+      Amazing. Katie, thank you so much.
+  00:12:06 - Katie Milne
+      Perfect. No worries. Well, you never know if you need anything.
+  00:12:09 - Konstantinos Koukoravas
+      Cheers.
+  00:12:10 - Katie Milne
+      Have a lovely Christmas.

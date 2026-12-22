@@ -27,6 +27,7 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - On 2026-12-02, sent her initial video script idea covering four scenarios where calorie/macro tracking helps (GLP-1 under-eating, diabetes carb/insulin management, athletic performance/recovery, intentional weight loss). Michael replied he will review it with the team after traveling.
 - On 2026-12-11, following Michael's approval of her original script, clarified she meant revisions ("Yes, revisions.") when asking how many edits/revisions are included before submitting her Reel.
 - On 2026-12-18, submitted her first draft video to [[people/michael-michelis]], asking to verify pronunciation of "Qalzy" and offering to film a product demonstration or add extra talking points. On 2026-12-19, Michael forwarded it to [[people/kostas-koukoravas]] noting he likes it and plans to request a demo clip.
+- On 2026-12-21, [[people/michael-michelis]] approved her draft and asked her to film a short meal demo (tare, Live Scan, screen closeup); Lisa confirmed she will film it separately and edit it into the clip, which Michael approved.
 
 <!-- timeline -->
 

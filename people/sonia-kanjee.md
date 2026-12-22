@@ -23,6 +23,7 @@ Founder and CEO of BRDG (`www.brdg.us`), an advisory practice specializing in US
 - Emphasized that physical inventory stored at ShipBots in California creates physical nexus that supersedes economic nexus thresholds ($100k/$500k) and mandates California corporate tax and sales tax filings.
 - Recommended ecosystem partners: Opus Virtual Offices (dedicated suite/lease for commercial banking), Stripe Atlas, Abacai / E-commerce Accountants, and automated sales tax software ($250/mo).
 - On 2026-11-30, followed up with [[people/kostas-koukoravas]] and [[people/michael-michelis]] on selecting a preferred US operating model so BRDG can prepare a fee proposal.
+- On 2026-12-21, sent a follow-up checking if Qalzy has any further thoughts on the proposed US operating structure.
 
 ## Referenced by
 - Referenced in [BRDG: US Operating Models, Customs Regulations & Nexus Strategy](../meetings/2026-10-22_BRDG_US_Operating_Models_and_Wholesale_Expansion)

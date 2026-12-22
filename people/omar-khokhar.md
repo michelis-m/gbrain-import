@@ -28,6 +28,7 @@ title: Dr. Omar Khokhar
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
 - On 2026-12-05, replied to [[people/michael-michelis]]'s follow-up noting his daughter is visiting this weekend to help film a better video, and asked how to tell the scale to ignore the weight of the plate (tare function).
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
+- On 2026-12-21, replied to Michael's follow-up confirming he is refilming the video today ("yes today, doing video over!") and asked whether Qalzy wants raw video and audio or a finished reel.
 
 <!-- timeline -->
 

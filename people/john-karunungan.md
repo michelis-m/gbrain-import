@@ -31,6 +31,7 @@ Team member handling brand catalogs, product mapping, new arrivals, and category
 - In the 2026-11-20 standup, reported completing image quality for De Cuba and Guess, Guess re-approvals, De Cuba Shop the Look, and Guess Shop the Look; continuing with De Cuba new arrivals (~6-7 items) and finishing De Cuba tasks for the week.
 - In the 2026-11-23 standup, aligned with [[people/michael-michelis]] on establishing De Cuba as the standing priority for Mondays; confirmed running the 2:45 batch job and finishing task 5.1 before continuing with Guess.
 - In the 2026-11-27 standup, reported completing image quality for Guess, De Cuba, and Guess Shop the Look yesterday; started today with Guess Shop the Look, then continuing with De Cuba and Guess.
+- On 2026-12-21, [[people/kostas-koukoravas]] and [[people/michael-michelis]] decided to end John's Intelistyle engagement effective end of year following Guess's cancellation (leaving only ~800 products across Australian clients). Kostas will first request any remaining Decuba/outerwear merchandising rules before notifying him.
 
 ## Referenced by
 
