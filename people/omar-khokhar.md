@@ -30,6 +30,7 @@ title: Dr. Omar Khokhar
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails)
 - On 2026-12-21, replied to Michael's follow-up confirming he is refilming the video today ("yes today, doing video over!") and asked whether Qalzy wants raw video and audio or a finished reel.
 - On 2026-12-22, submitted his draft video (`A917A1AB-2215-42D4-A04E-840D89DB7779.mp4`) via Google Drive (`https://drive.google.com/file/d/15LqI_U01OnB9zabsArIAVsQEVRzYVYq3/view?usp=sharing`) and granted access to [[people/michael-michelis]] for review.
+- On 2026-12-23, [[people/michael-michelis]] approved the draft video (*"This is amazing!"*), sent a Meta partnership request, and shared a Google Drive upload folder (`https://drive.google.com/drive/folders/10IqYwZAmVkCozu6JiLaG3aI-wM7VUjyK?usp=sharing`) for raw scale footage. Dr. Omar confirmed he can post on **December 24, 2026**; Michael asked for his final invoice once posted.
 
 <!-- timeline -->
 
@@ -41,3 +42,4 @@ title: Dr. Omar Khokhar
 - **2026-11-12** — reviewed, signed, and returned the executed creator contract. Provided shipping address for complimentary black scale (3 Smokey Court, Bloomington, IL 61704, phone 309-696-1294). Inquired about PayPal payment; [[peopl...
 - **2026-11-13** — confirmed that his PayPal payout address matches his primary email (`okhokhar78@yahoo.com`) for the initial $125 upfront deposit invoice.
 - **2026-12-22** — Submitted Qalzy draft video (`A917A1AB-2215-42D4-A04E-840D89DB7779.mp4`) via Google Drive and granted access for review.
+- **2026-12-23** — Draft video approved by [[people/michael-michelis]]; confirmed posting on Dec 24 and received Drive link for raw footage upload.

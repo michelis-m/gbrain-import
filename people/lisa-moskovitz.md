@@ -29,6 +29,7 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - On 2026-12-18, submitted her first draft video to [[people/michael-michelis]], asking to verify pronunciation of "Qalzy" and offering to film a product demonstration or add extra talking points. On 2026-12-19, Michael forwarded it to [[people/kostas-koukoravas]] noting he likes it and plans to request a demo clip.
 - On 2026-12-21, [[people/michael-michelis]] approved her draft and asked her to film a short meal demo (tare, Live Scan, screen closeup); Lisa confirmed she will film it separately and edit it into the clip, which Michael approved.
 - On 2026-12-22, emailed [[people/michael-michelis]] reporting trouble pairing the Qalzy scale with her phone so it displays calories and macros (app is not finding the device after following the guide) and requested troubleshooting tips.
+- On 2026-12-23, reported the scale still will not pair (only displays "taring," never "pairing"). [[people/michael-michelis]] sent exact reset-to-pairing steps (turn on scale, immediately and repeatedly press Tare until pairing screen appears, select Reset, then pair in app Settings); Lisa plans to retry later today.
 
 <!-- timeline -->
 
@@ -38,3 +39,4 @@ Prominent New York registered dietitian, author, and founder of NY Nutrition Gro
 - **2026-11-17** — returned the executed Qalzy influencer/practitioner partnership agreement signed.
 - **2026-11-18** — agreed to PayPal for upfront payment, submitted invoice for the initial 50% retainer, and provided shipping address (9 Hilltop Drive, N. Caldwell NJ 07006, 732-598-7221) for scale delivery.
 - **2026-12-22** — Reported scale-to-phone pairing issue while preparing to film the Qalzy meal demo clip and requested troubleshooting tips.
+- **2026-12-23** — Continued pairing troubleshooting ("taring" instead of "pairing"); [[people/michael-michelis]] sent reset-to-pairing instructions.

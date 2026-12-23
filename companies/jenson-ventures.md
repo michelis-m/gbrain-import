@@ -23,6 +23,7 @@ Jenson Ventures is a London-based early-stage venture capital firm specializing 
 ## Track Record & Sector Focus
 - Active investor across B2B SaaS, digital health, and consumer hardware startups (notably backing hardware innovations such as electric oral care and water filtration systems).
 - Early investor in [[companies/qalzy]].
+- On 2026-12-23, [[people/jeffrey-faustin]] attended Qalzy's December Board meeting reviewing record November results (£131k Xero rev, £9.4k profit, 808 scales, $300k last-30d sales, 10k expedited batch).
 
 ## Referenced by
 - Referenced in [Investor Introduction: REMAKER <> Jenson Ventures](../emails/2026-10-02_REMAKER_Jenson_Ventures_Investor_Intro)

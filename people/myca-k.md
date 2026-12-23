@@ -14,6 +14,7 @@ UGC creator commissioned by [[people/michael-michelis]] for [[companies/qalzy]] 
 ## Facts & Notes
 - Delivered completed UGC video ad order on 2026-09-10 for review.
 - Delivered revised video creative on 2026-09-12 addressing review feedback.
+- On 2026-12-22, messaged [[people/michael-michelis]] on Fiverr asking permission to list [[companies/qalzy]] as a featured client on her Fiverr profile and offering help on upcoming projects. Discussed in the 2026-12-23 founders' Board Prep sync (Qalzy is still running her video after ~6 months despite ~2 months original rights; [[people/kostas-koukoravas]] suggested allowing a clip only if the brand name "Qalzy" is never mentioned in the video or description).
 
 ## Referenced by
 
@@ -28,3 +29,4 @@ UGC creator commissioned by [[people/michael-michelis]] for [[companies/qalzy]] 
 
 - **2026-09-10** — Delivered completed UGC video ad order on 2026-09-10 for review.
 - **2026-09-12** — Delivered revised video creative on 2026-09-12 addressing review feedback.
+- **2026-12-22** — Messaged on Fiverr asking to list Qalzy as a featured client; founders discussed approving only without "Qalzy" brand mention.

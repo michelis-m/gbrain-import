@@ -52,6 +52,7 @@ Health and fitness creator and founder of a women's wellness group who partnered
   - Add-ons: Paid ad usage (+25%/30 days or +100%/6 months), Partnership ads (+$150/video/month), Category exclusivity (+20%), Raw footage ($100/shoot).
 - Referenced in [Jenn Giamo Ongoing Content Partnership Proposal](../emails/2026-11-23_Jenn_Giamo_Ongoing_Content_Partnership_Proposal)
 - Referenced in [Daily Email Summary: 2026-11-23](../emails/2026-11-23_daily_emails)
+- On 2026-12-23, responded immediately to [[people/michael-michelis]]'s holiday review request, left a **5-star Trustpilot review** praising Qalzy for client macro coaching and weekly food log accountability (`https://uk.trustpilot.com/reviews/6b2be80000380f4653990643`), noted she has shared Qalzy with several clients and has 2027 content ideas; Michael invited her to the affiliate program with code **`jenn`** (10% off / 10% commission).
 
 ## Referenced by
 - Referenced in [Creator Operations: Jennifer Giamo Final Invoice Received](../emails/2026-11-22_Jenn_Giamo_Final_Invoice)
@@ -62,3 +63,4 @@ Health and fitness creator and founder of a women's wellness group who partnered
 ## Timeline
 
 - **2026-10-16** — accepted Qalzy's creator partnership offer: complimentary Qalzy smart scale ($199 value) + $175 flat fee in exchange for 1 dedicated Instagram Reel and 60-day Meta ad usage rights.
+- **2026-12-23** — Left 5-star Trustpilot review for Qalzy; invited to affiliate program (code `jenn`, 10% off / 10% commission).
