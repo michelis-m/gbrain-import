@@ -26,6 +26,8 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - On 2026-12-02, confirmed everything looks great in the revised contract and will send the signed agreement, shipping details, and $100 deposit (+ PayPal fees) invoice within 1 to 2 days after returning from Chicago.
 - On 2026-12-10, returned the signed agreement, sent PayPal Invoice #0005 for $105.77 USD (50% upfront payment + processing fees), and provided her shipping address (`11050 SE 92nd Ct, Happy Valley, OR 97086`) and phone (`503-481-9190`). Noted she will be traveling January 6 to 10 and requested a countersigned copy of the agreement.
 - On 2026-12-11, [[people/kostas-koukoravas]] paid PayPal Invoice #0005 ($105.77 USD) and [[people/michael-michelis]] shipped her Qalzy scale; Jamie confirmed receiving payment and shipping info.
+- On 2026-12-15, confirmed receiving the Qalzy scale and excitement to unbox and set it up.
+- On 2026-12-24, [[people/michael-michelis]] followed up asking for an estimated video delivery timeline to coordinate with the team.
 
 <!-- timeline -->
 
@@ -36,3 +38,5 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - **2026-11-30** — confirmed [[people/michael-michelis]]'s edits in the Google Doc and requested explicitly specifying in the Campaign Schedule that no content licensing, paid media usage, whitelisting, or exclusivity is included (to ov...
 - **2026-12-01** — [[people/michael-michelis]] added that explicit exclusion under Campaign-Specific Terms (confirming Qalzy can share the original YouTube link) and requested her full address, phone number, and $100 deposit invoice upo...
 - **2026-12-02** — confirmed everything looks great in the revised contract and will send the signed agreement, shipping details, and $100 deposit (+ PayPal fees) invoice within 1 to 2 days after returning from Chicago.
+- **2026-12-15** — Confirmed receipt of complimentary Qalzy scale.
+- **2026-12-24** — [[people/michael-michelis]] followed up requesting an ETA on her YouTube video.

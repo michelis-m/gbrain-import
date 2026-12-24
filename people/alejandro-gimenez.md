@@ -33,6 +33,7 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
 - On 2026-12-14 (late evening UTC / Dec 15 EET), delivered the revised video via WeTransfer (`https://we.tl/t-CMaV7cB3W3WQctmo`) with a larger text overlay and sound pointing to the button ("Live Scan Button also shows calories directly on the scale") following Michael's request to fix "Barcode Button." Waiting for the remaining 50% payment ($150) before releasing/proceeding.
 - On 2026-12-18, [[people/kostas-koukoravas]] paid the remaining balance and [[people/michael-michelis]] confirmed payment. Alejandro confirmed he is posting on Dec 18 or Dec 19, will send the links, and has Meta Partnership Ads enabled.
 - On 2026-12-21, confirmed all Qalzy content went live over the weekend and today, sharing links across YouTube (`MgsLfXBEt8A`), YouTube Shorts (`ZVjNIabTgz8`), Facebook, and Instagram (`DhNgHb4MM9v`).
+- On 2026-12-24, replied warmly to [[people/michael-michelis]]'s Christmas review-request email saying he will check the links and leave a review, and looks forward to potentially collaborating again in 2027.
 
 <!-- timeline -->
 
@@ -42,3 +43,5 @@ Video creator and content producer contacted for potential Qalzy YouTube review 
 - **2026-11-27** — reached agreement with [[people/michael-michelis]]: $300 flat fee, complimentary Qalzy scale ($199 value), and 10% affiliate commission. Alex also offered to enable Meta Partnership Ads on Instagram and Facebook, and...
 - **2026-11-28** — reviewed Qalzy's standard agreement and requested schedule adjustments:
 - **2026-11-30** — digitally signed the updated agreement and invoiced the $150 (50%) upfront deposit. [[people/michael-michelis]] paid the invoice and shipped the gifted Qalzy scale.
+- **2026-12-21** — Published all Qalzy video content across YouTube, YouTube Shorts, Facebook, and Instagram.
+- **2026-12-24** — Replied to Christmas email agreeing to leave a Qalzy review and expressing interest in collaborating again in 2027.

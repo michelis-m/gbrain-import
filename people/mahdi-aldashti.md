@@ -59,6 +59,8 @@ Met with [[people/michael-michelis]] and [[people/kostas-koukoravas]] to negotia
   - Subscription dispute: Mahdi requested 30% subscription revenue share. Founders rejected unburdened sharing given Qalzy's ongoing cloud, AI token, and engineering costs; agreed to offer two proposals (Option A: $75 hardware-only without subscription share; Option B: hardware price plus estimated cloud/IT maintenance costs enabling subscription sharing).
 - **2026-10-24 Barcode Nutrition Discrepancy Email:**
   - Mahdi emailed following the call noting barcode scans yielded different macronutrient numbers compared to physical printed nutrition labels (especially large divergence on mayonnaise). Kostas requested product barcode numbers for engineering investigation.
+- **2026-12-24 AI Saved Recipes Feature Update:**
+  - [[people/michael-michelis]] emailed Mahdi (cc [[people/kostas-koukoravas]]) wishing Merry Christmas and informing him Qalzy released the new AI feature that automatically recognizes users' own saved recipes and custom foods while learning from corrections over time, inviting his feedback.
 
 ## Referenced by
 - Referenced in [Qalzy <> Mahdi Aldashti: Kuwait Commercial Distribution Agreement, Pricing & Localization](../meetings/2026-10-24_Mahdi_Aldashti_Kuwait_Distribution_Commercial_Terms)

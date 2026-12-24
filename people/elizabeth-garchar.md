@@ -2,18 +2,31 @@
 type: person
 title: Elizabeth Garchar
 role: Influencer / Content Creator
+aliases:
+  - Elizabeth Garchar, MD
+  - Elizabeth Rodriguez
+  - elizabethluna14@gmail.com
+  - "@liz_g_md"
 ---
 
 # Elizabeth Garchar
 
-- **Role:** Influencer / Content Creator (focuses on pregnancy/nutrition content; refuses weight-loss or calorie-restriction claims during pregnancy).
-- **Relationship with Qalzy:** Negotiating a paid influencer partnership (`Qalzy_Influencer_Content_Creator_Elizabeth_Garchar.docx`, Google Docs ID `1UU8MSZFHdYnFyA7iKSypaaaWnqDoSqTE`).
+- **Role:** Physician (MD) & Influencer / Content Creator (`@liz_g_md`; focuses on pregnancy/nutrition content; refuses weight-loss or calorie-restriction claims during pregnancy).
+- **Email:** `elizabethluna14@gmail.com` (displays as Elizabeth Rodriguez)
+- **Phone:** `505-603-2050`
+- **Address:** `5801 Tinnin Rd NW, Albuquerque, NM 87107`
+- **Venmo:** `@Elizabeth-Garchar` (verify phone ending `2050`)
+- **Relationship with Qalzy:** Paid influencer partnership (`Qalzy_Influencer_Content_Creator_Elizabeth_Garchar.docx`, Google Docs ID `1UU8MSZFHdYnFyA7iKSypaaaWnqDoSqTE`).
 - **2026-12-03 Contract Counter-Proposal:**
   - $550 total ($250 reel, $150 30-day paid-media licence, $100 raw footage, $50 exclusivity) + Qalzy scale, 50% upfront / 50% on delivery.
   - 12-month organic usage (not perpetual); 30-day paid media from Qalzy ad accounts only (no whitelisting/Partnership Ads); 3-month exclusivity limited to AI/smart kitchen scales; raw footage restricted to edits of the approved reel; creative brief and final claim approval required before signing.
+- **2026-12-24 Upfront Invoice Submitted ($125.00):**
+  - Emailed Invoice **`001`** (`qalzy-invoice-001.pdf`, dated Dec 22, 2026) for Sponsored Instagram Reel (*"Protein and fiber in pregnancy, posted on @liz_g_md. Terms per signed agreement."*).
+  - Total fee **$250.00 USD** split 50/50: **$125.00 due now** (upfront) and $125.00 on posting via Venmo `@Elizabeth-Garchar` (phone ending `2050`).
 
 <!-- timeline -->
 
 ## Timeline
 
 - **2026-12-03** — **2026-12-03 Contract Counter-Proposal:**
+- **2026-12-24** — Submitted Invoice `001` ($250 total; **$125.00 upfront due now** via Venmo `@Elizabeth-Garchar`) for sponsored pregnancy nutrition Reel on `@liz_g_md`.
