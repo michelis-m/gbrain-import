@@ -28,6 +28,7 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - On 2026-12-11, [[people/kostas-koukoravas]] paid PayPal Invoice #0005 ($105.77 USD) and [[people/michael-michelis]] shipped her Qalzy scale; Jamie confirmed receiving payment and shipping info.
 - On 2026-12-15, confirmed receiving the Qalzy scale and excitement to unbox and set it up.
 - On 2026-12-24, [[people/michael-michelis]] followed up asking for an estimated video delivery timeline to coordinate with the team.
+- On 2026-12-24 (21:31 EET), replied projecting mid-to-late January delivery (Jan 29 end of 45-day window; traveling Jan 6 to 10; waiting for sunny weather in rainy Oregon). Provided candid UX feedback that the scale is less intuitive than expected, specifically asking when to use Live Scan vs. Quick Scan for packaged foods and portions (coffee/grounds/creamers, cereal/milk refills), asking if she can access the paid app version for viewers, outlining a protein-rich salmon bowl recipe meal prep demo, and asking about taking the scale to a restaurant (Wi-Fi requirement and restaurant plate weight).
 
 <!-- timeline -->
 
@@ -39,4 +40,4 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - **2026-12-01** — [[people/michael-michelis]] added that explicit exclusion under Campaign-Specific Terms (confirming Qalzy can share the original YouTube link) and requested her full address, phone number, and $100 deposit invoice upo...
 - **2026-12-02** — confirmed everything looks great in the revised contract and will send the signed agreement, shipping details, and $100 deposit (+ PayPal fees) invoice within 1 to 2 days after returning from Chicago.
 - **2026-12-15** — Confirmed receipt of complimentary Qalzy scale.
-- **2026-12-24** — [[people/michael-michelis]] followed up requesting an ETA on her YouTube video.
+- **2026-12-24** — [[people/michael-michelis]] followed up requesting an ETA on her YouTube video; Jamie replied projecting mid-to-late January delivery (by Jan 29), flagging Live Scan vs. Quick Scan UX confusion, and asking about paid app access and restaurant usage.
