@@ -1,6 +1,9 @@
 ---
 type: person
 title: Jamie (The Holistic Hazelnut)
+aliases:
+  - theholistichazelnut@gmail.com
+  - Jamie Bowden
 ---
 
 # Jamie (The Holistic Hazelnut)
@@ -30,6 +33,7 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - On 2026-12-24, [[people/michael-michelis]] followed up asking for an estimated video delivery timeline to coordinate with the team.
 - On 2026-12-24 (21:31 EET), replied projecting mid-to-late January delivery (Jan 29 end of 45-day window; traveling Jan 6 to 10; waiting for sunny weather in rainy Oregon). Provided candid UX feedback that the scale is less intuitive than expected, specifically asking when to use Live Scan vs. Quick Scan for packaged foods and portions (coffee/grounds/creamers, cereal/milk refills), asking if she can access the paid app version for viewers, outlining a protein-rich salmon bowl recipe meal prep demo, and asking about taking the scale to a restaurant (Wi-Fi requirement and restaurant plate weight).
 - On 2026-12-26 (16:38 EET), [[people/michael-michelis]] replied accepting mid-to-late January delivery (by Jan 29), explaining Quick Scan vs. Live Scan workflows (packaged foods flat or at 45 degrees, coffee + creamers, cereal/milk session memory, Scale Guide link), clarifying free app (unlimited scale AI scans) vs. optional Premium ($49/yr, 1st month free) with an offer to unlock Premium on her account, praising her salmon bowl recipe demo (highlighting new AI recognition of saved recipes/custom foods), advising phone-only AI photo scanning for restaurants like fish tacos, and confirming her Shopify Collabs link + 10% audience code before publishing.
+- On 2026-12-27 (00:22 EET), replied from a restaurant noting she did not realize the free tier only allows 1 free phone AI scan per day, used it on her chips, and could not scan her taco plate. Confirmed her app signup email is `theholistichazelnut@gmail.com` and requested complimentary Premium access soon.
 
 <!-- timeline -->
 
@@ -43,3 +47,4 @@ Food and nutrition content creator specializing in healthy kitchen recipes and m
 - **2026-12-15** — Confirmed receipt of complimentary Qalzy scale.
 - **2026-12-24** — [[people/michael-michelis]] followed up requesting an ETA on her YouTube video; Jamie replied projecting mid-to-late January delivery (by Jan 29), flagging Live Scan vs. Quick Scan UX confusion, and asking about paid app access and restaurant usage.
 - **2026-12-26** — [[people/michael-michelis]] replied confirming mid-to-late January timeline (by Jan 29), detailing Quick Scan vs. Live Scan workflows, offering to unlock Premium app access, and recommending phone AI photo logging for restaurants.
+- **2026-12-27** — Replied from a restaurant after hitting the 1/day free phone AI scan limit on chips (unable to scan her taco plate); confirmed app email `theholistichazelnut@gmail.com` for complimentary Premium unlock.
