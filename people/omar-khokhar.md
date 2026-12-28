@@ -32,6 +32,7 @@ title: Dr. Omar Khokhar
 - On 2026-12-22, submitted his draft video (`A917A1AB-2215-42D4-A04E-840D89DB7779.mp4`) via Google Drive (`https://drive.google.com/file/d/15LqI_U01OnB9zabsArIAVsQEVRzYVYq3/view?usp=sharing`) and granted access to [[people/michael-michelis]] for review.
 - On 2026-12-23, [[people/michael-michelis]] approved the draft video (*"This is amazing!"*), sent a Meta partnership request, and shared a Google Drive upload folder (`https://drive.google.com/drive/folders/10IqYwZAmVkCozu6JiLaG3aI-wM7VUjyK?usp=sharing`) for raw scale footage. Dr. Omar confirmed he can post on **December 24, 2026**; Michael asked for his final invoice once posted.
 - On 2026-12-24, confirmed posting today; [[people/michael-michelis]] praised the published video (*"Great work! We'll push ads on our end"*) and shared Dr. Omar's videos with Qalzy's ad team (noted in the Dec 24 founders sync). Dr. Omar submitted final Invoice **`OK-20261224-02`** (`Qalzy_Invoice_OK-20261224-02.pdf`) for **$125.00 USD** (final 50% balance of $250 total, due upon receipt).
+- On 2026-12-28, [[people/michael-michelis]] confirmed final Invoice `OK-20261224-02` ($125.00) is paid (18:44 EET), invited an optional review on App Store/Google Play/Trustpilot, and expressed interest in collaborating again in 2027. Dr. Omar acknowledged (19:38 EET: *"appreciate it!"*).
 
 <!-- timeline -->
 
@@ -45,3 +46,4 @@ title: Dr. Omar Khokhar
 - **2026-12-22** — Submitted Qalzy draft video (`A917A1AB-2215-42D4-A04E-840D89DB7779.mp4`) via Google Drive and granted access for review.
 - **2026-12-23** — Draft video approved by [[people/michael-michelis]]; confirmed posting on Dec 24 and received Drive link for raw footage upload.
 - **2026-12-24** — Published Qalzy Reel (praised by [[people/michael-michelis]] and forwarded to ad team) and submitted final 50% Invoice `OK-20261224-02` ($125.00 USD).
+- **2026-12-28** — Final Invoice `OK-20261224-02` ($125.00) confirmed paid by [[people/michael-michelis]] (with optional review ask); Dr. Omar acknowledged.

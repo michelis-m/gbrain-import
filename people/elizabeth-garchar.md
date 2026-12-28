@@ -23,6 +23,9 @@ aliases:
 - **2026-12-24 Upfront Invoice Submitted ($125.00):**
   - Emailed Invoice **`001`** (`qalzy-invoice-001.pdf`, dated Dec 22, 2026) for Sponsored Instagram Reel (*"Protein and fiber in pregnancy, posted on @liz_g_md. Terms per signed agreement."*).
   - Total fee **$250.00 USD** split 50/50: **$125.00 due now** (upfront) and $125.00 on posting via Venmo `@Elizabeth-Garchar` (phone ending `2050`).
+- **2026-12-28 Upfront Payment Confirmed & Posting Timing Question:**
+  - [[people/michael-michelis]] confirmed Invoice `001` ($125.00 upfront) is paid (18:46 EET) and invited an optional honest review on the App Store, Google Play, or Trustpilot.
+  - Elizabeth replied (20:27 EET) confirming she sees payment and asking when Michael wants her to post the reel or whether it needs further edits.
 
 <!-- timeline -->
 
@@ -30,3 +33,4 @@ aliases:
 
 - **2026-12-03** — **2026-12-03 Contract Counter-Proposal:**
 - **2026-12-24** — Submitted Invoice `001` ($250 total; **$125.00 upfront due now** via Venmo `@Elizabeth-Garchar`) for sponsored pregnancy nutrition Reel on `@liz_g_md`.
+- **2026-12-28** — Upfront Invoice `001` ($125.00) paid; Elizabeth confirmed receipt and asked when to post the reel or if further edits are needed.

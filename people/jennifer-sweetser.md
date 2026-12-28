@@ -23,6 +23,7 @@ title: Jennifer Sweetser
 - On 2026-12-19, confirmed she accepted the Meta Partnership Ad request and will post her approved video and tag `@getqalzy` this weekend (Dec 19 to 20). Praised the scale (*"This is a great scale! Amazing creation"*) and expressed interest in collaborating again.
 - On 2026-12-22, confirmed she posted on Instagram, Facebook, and TikTok, and submitted her final invoice (`Invoice_Qalzy_Jennifer_Sweetser_Dec_22_2026.pdf`) for **$87.50** (remaining 50% balance) via PayPal (`jensweets@att.net`). Note: Meta flagged ad `22-12-2026_jennifer x qalzy v2 - screen hook_Video_2` (Ad ID `52661182711939`) for Prohibited Commercial Practices (needs appeal).
 - On 2026-12-23, [[people/michael-michelis]] thanked her and forwarded her $87.50 final invoice (`Invoice_Qalzy_Jennifer_Sweetser_Dec_22_2026.pdf`) to [[people/kostas-koukoravas]] for payment.
+- On 2026-12-28 (18:45 EET), [[people/michael-michelis]] confirmed her $87.50 final invoice is paid, thanked her for posting across Instagram, Facebook, and TikTok, and invited an optional honest review on App Store, Google Play, or Trustpilot.
 
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-11-16](../emails/2026-11-16_daily_emails)
@@ -39,3 +40,4 @@ title: Jennifer Sweetser
 - **2026-11-13** — confirmed shipping address (1373 Mar Reef Cove 217, San Diego, CA 92154) and telephone number (619-997-7248) for carrier fulfillment; confirmed she is sending an invoice for the initial 50% deposit ($87.50).
 - **2026-12-22** — Posted Qalzy content on Instagram, Facebook, and TikTok; submitted final invoice for $87.50 (PayPal: `jensweets@att.net`).
 - **2026-12-23** — Final invoice ($87.50) forwarded by [[people/michael-michelis]] to [[people/kostas-koukoravas]] for settlement.
+- **2026-12-28** — Final invoice ($87.50) confirmed paid by [[people/michael-michelis]] with optional App Store / Google Play / Trustpilot review request.

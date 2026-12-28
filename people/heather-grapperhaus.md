@@ -28,6 +28,7 @@ aliases:
 - On 2026-12-05, checked in to report her hard cast comes off Monday, December 7, praised the scale from informal use, and asked what to focus on next week to get content moving.
 - On 2026-12-16, held a 10-minute creative briefing call with [[people/michael-michelis]] (listed as "Heather Renee"). Shared that she is vegetarian with ~14,000 followers (~98% male, working to grow her female audience), loved the Qalzy scale, and had a major "aha" moment discovering Vitamin D and Vitamin C deficiencies. Suggested adding an app goal for "maintain weight / build muscle (increase protein)". Confirmed 60-day paid partnership ad terms (1 Reel + raw footage), plans to film over the weekend of Dec 19 to 20, 2026, and received top-performing Meta Ad Library creator ad links from Michael by email after the call.
 - On 2026-12-26 (19:21 EET), emailed [[people/michael-michelis]] confirming all clips were filmed this week, edits are being finalized, and uploads should be ready later on Dec 26 or Dec 27, 2026.
+- On 2026-12-28 (19:01 EET), [[people/michael-michelis]] replied thanking her for the update, noting he is traveling these days, and asking her to let him know once clips are uploaded.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails) and [Heather Grapperhaus Creator Content Briefing](../meetings/2026-12-16_Heather_Grapperhaus_Creator_Content_Briefing)
 
 <!-- timeline -->
@@ -41,3 +42,4 @@ aliases:
 - **2026-11-10** — [[people/michael-michelis]] confirmed a Qalzy scale shipment has been arranged. Heather submitted her $150 invoice (Invoice #0001 under Heather Thixton via PayPal); Michael forwarded it to [[people/kostas-koukoravas]]...
 - **2026-12-16** — Held creative briefing call with [[people/michael-michelis]]; confirmed 60-day paid partnership ad terms (1 Reel + raw footage) and filming plan.
 - **2026-12-26** — Reported all clips filmed this week; finalizing edits with uploads expected Dec 26 or Dec 27, 2026.
+- **2026-12-28** — [[people/michael-michelis]] acknowledged filming update while traveling; awaiting clip upload notification.
