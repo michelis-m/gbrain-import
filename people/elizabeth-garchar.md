@@ -26,6 +26,8 @@ aliases:
 - **2026-12-28 Upfront Payment Confirmed & Posting Timing Question:**
   - [[people/michael-michelis]] confirmed Invoice `001` ($125.00 upfront) is paid (18:46 EET) and invited an optional honest review on the App Store, Google Play, or Trustpilot.
   - Elizabeth replied (20:27 EET) confirming she sees payment and asking when Michael wants her to post the reel or whether it needs further edits.
+- **2026-12-29 Subtitle Typo Edit & Collaboration Tag Request:**
+  - [[people/michael-michelis]] replied (10:33 EET) confirming he saw her uploaded files, asking her to fix a small subtitle typo (`"Qualsy"` instead of `"Qalzy"`), confirming he sent a Meta partnership request, and requesting she add `@getqalzy` as collaborator when posting.
 
 <!-- timeline -->
 
@@ -34,3 +36,4 @@ aliases:
 - **2026-12-03** — **2026-12-03 Contract Counter-Proposal:**
 - **2026-12-24** — Submitted Invoice `001` ($250 total; **$125.00 upfront due now** via Venmo `@Elizabeth-Garchar`) for sponsored pregnancy nutrition Reel on `@liz_g_md`.
 - **2026-12-28** — Upfront Invoice `001` ($125.00) paid; Elizabeth confirmed receipt and asked when to post the reel or if further edits are needed.
+- **2026-12-29** — [[people/michael-michelis]] acknowledged uploaded files, requested fixing subtitle typo ("Qualsy" -> "Qalzy"), sent Meta partnership request, and asked to add `@getqalzy` as collaborator.

@@ -22,6 +22,7 @@ Instagram creator collaborating with Qalzy on a gifted-scale + affiliate basis.
 - Awaiting her phone number and signed agreement before shipping to Boca Raton, FL.
 - On 2026-12-23, [[people/michael-michelis]] followed up checking how things are going with the Qalzy scale and whether she has a rough timeline for filming.
 - On 2026-12-24, replied she has been testing the scale and already drafted several reels; [[people/michael-michelis]] shared Google Drive upload folder (`https://drive.google.com/drive/folders/1zp1TLl9BPOF241PiV6nfvBiO71uRDo6k?usp=sharing`); Andrea **uploaded her first Reel** at 20:02 EET for review and offered to discuss rates for additional pre-built reels if Qalzy likes the first one.
+- On 2026-12-29 (18:57 EET), [[people/michael-michelis]] reviewed her uploaded Reel, calling it quite good with 3 suggested edits: play the 0:09 scale screen zoom longer, fix 0:10 where the plate was not tared properly (sharing `https://qalzy.com/pages/scale-guide#scan-an-entire-meal`), and show her face briefly to strengthen the format.
 
 <!-- timeline -->
 
@@ -30,3 +31,4 @@ Instagram creator collaborating with Qalzy on a gifted-scale + affiliate basis.
 - **2026-12-01** — Michael sent her the Master Agreement & Campaign Schedule: complimentary Qalzy scale ($199 value), 10% Shopify Collabs affiliate commission + 10% audience discount code, 1 dedicated vertical Reel & raw footage within...
 - **2026-12-23** — [[people/michael-michelis]] followed up checking on her Qalzy scale experience and expected filming timeline.
 - **2026-12-24** — Uploaded first Qalzy Reel to Google Drive for review and offered to discuss pricing for several additional pre-built reels.
+- **2026-12-29** — [[people/michael-michelis]] reviewed uploaded Reel and requested 3 edits (longer 0:09 screen zoom, tare plate at 0:10, brief face shot).
