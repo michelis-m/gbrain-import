@@ -27,6 +27,7 @@ Wellness content creator partnering with [[companies/qalzy]] on a paid video col
 - On 2026-12-26 (19:09 EET), emailed [[people/michael-michelis]] pitching her creative concept *"Wellness doesn't have to be another full-time job"* (an everyday meal demonstration showcasing Qalzy's AI capabilities for busy women, plus the three alternative hooks from the brief) and adjusting her delivery target to **December 30, 2026** due to holiday festivities.
 - On 2026-12-26 (19:20 EET), [[people/michael-michelis]] approved the concept and advised introducing the Qalzy product early in the video.
 - On 2026-12-29 (20:52 EET), emailed [[people/michael-michelis]] confirming she has everything filmed and is working on editing today.
+- On 2026-12-30 (09:15 EET), [[people/michael-michelis]] replied thanking her for the update.
 
 ## Timeline
 
@@ -36,3 +37,4 @@ Wellness content creator partnering with [[companies/qalzy]] on a paid video col
 - **2026-12-14** — Confirmed receipt of Qalzy scale (delivered Dec 13); initially targeted Dec 26 delivery.
 - **2026-12-26** — Pitched creative concept ("Wellness doesn't have to be another full-time job") and updated delivery target to Dec 30, 2026; [[people/michael-michelis]] approved with guidance to introduce the product early.
 - **2026-12-29** — Confirmed all footage is filmed and editing is underway today.
+- **2026-12-30** — [[people/michael-michelis]] acknowledged Brei's filming/editing progress update.

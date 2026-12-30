@@ -30,6 +30,7 @@ aliases:
 - On 2026-12-26 (19:21 EET), emailed [[people/michael-michelis]] confirming all clips were filmed this week, edits are being finalized, and uploads should be ready later on Dec 26 or Dec 27, 2026.
 - On 2026-12-28 (19:01 EET), [[people/michael-michelis]] replied thanking her for the update, noting he is traveling these days, and asking her to let him know once clips are uploaded.
 - On 2026-12-28 (22:29 EET), Heather replied ready to upload clips and asking for the Google Drive link; on 2026-12-29 (10:11 EET), [[people/michael-michelis]] sent her the upload folder (`https://drive.google.com/drive/folders/1h-Mru71C4RxdFvIA1YaT3Lygys7ZO4Ak?usp=sharing`).
+- On 2026-12-29 (23:25 EET), replied confirming she believes all clips are uploaded to the Google Drive folder and asking Michael to let her know if anything is missing.
 - Referenced in [Daily Email Summary: 2026-12-05](../emails/2026-12-05_daily_emails) and [Heather Grapperhaus Creator Content Briefing](../meetings/2026-12-16_Heather_Grapperhaus_Creator_Content_Briefing)
 
 <!-- timeline -->
@@ -44,4 +45,4 @@ aliases:
 - **2026-12-16** — Held creative briefing call with [[people/michael-michelis]]; confirmed 60-day paid partnership ad terms (1 Reel + raw footage) and filming plan.
 - **2026-12-26** — Reported all clips filmed this week; finalizing edits with uploads expected Dec 26 or Dec 27, 2026.
 - **2026-12-28** — [[people/michael-michelis]] acknowledged filming update while traveling; Heather requested Google Drive upload link ready to upload clips.
-- **2026-12-29** — [[people/michael-michelis]] sent Google Drive upload folder link (`1h-Mru71C4RxdFvIA1YaT3Lygys7ZO4Ak`).
+- **2026-12-29** — [[people/michael-michelis]] sent Google Drive upload folder link (`1h-Mru71C4RxdFvIA1YaT3Lygys7ZO4Ak`); Heather uploaded deliverables later that night (23:25 EET) and requested completeness review.

@@ -23,6 +23,8 @@ Portless support representative managing order exceptions, warehouse holds, cust
 - On 2026-11-17, investigated delayed customer orders #2770 and #2820 (past 48h SLA), confirmed both were in picking at Shenzhen warehouse with no system holds, and instructed the fulfillment team to expedite shipment.
 - On 2026-12-28, confirmed Order `#4211` (`FLY1635719819`) cleared US customs in Chicago on Dec 25 and was handed over to USPS on Dec 27 (`9235990427704201195469`).
 - On 2026-12-29 (10:42 EET), confirmed receipt of Qalzy's Shipment Issues Form for lost-in-transit Order `#3142` (`FLY1688668471`, Rachael Anilo, refunded $209.08 by Qalzy), verified nothing further is needed from Qalzy, and routed the claim to Portless's claims team for credit.
+- On 2026-12-29 (23:24 EET), confirmed Order `#3143` (Cathleen Quinn, `FLY1640318487` / USPS `9235990411394300749275`) has been held in US customs inspection since Dec 1 and classified it as lost/unrecoverable, advising Qalzy to submit the Shipment Issues Form (plus a new Shopify order if reshipping).
+- On 2026-12-30 (17:39 EET), confirmed Order `#4196` (Derek Jordan, `FLY1667882693` / USPS `9235990427704201174679`) is in transit and moving (handed over in Chicago Dec 27; USPS routing scan Dec 29; delayed by peak holiday volumes and cannot be cancelled).
 
 ## Referenced by
 
@@ -47,4 +49,5 @@ Portless support representative managing order exceptions, warehouse holds, cust
 - **2026-10-13** — updated the HS codes for order `#PBID007833475` to recommended valid codes (`QZ-01-WHT`: `8423100010`, `QZ-CHG-EU`: `8504409510`), confirmed the parcel was returned safely to their facility after label voiding, and pr...
 - **2026-10-17** — intercepted customer order #2457 before picking/packing at the Shenzhen facility following [[people/kostas-koukoravas]]'s cancellation request, and reminded Qalzy to cancel the order on Shopify to keep inventory aligned.
 - **2026-12-28** — Confirmed Order `#4211` cleared US customs Dec 25 and was handed over to USPS Dec 27.
-- **2026-12-29** — Confirmed Shipment Issues Form received for lost Order `#3142` (`FLY1688668471`) and routed claim to Portless claims team for credit.
+- **2026-12-29** — Confirmed Shipment Issues Form received for lost Order `#3142` (`FLY1688668471`) and routed claim to Portless claims team for credit; classified Order `#3143` (`FLY1640318487`) as lost/unrecoverable after US customs hold since Dec 1.
+- **2026-12-30** — Confirmed Order `#4196` (`FLY1667882693`) is moving in transit (Chicago handover Dec 27, USPS routing scan Dec 29) and cannot be cancelled.
