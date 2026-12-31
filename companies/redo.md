@@ -19,6 +19,7 @@ aliases:
   - [[people/alec]] (Support / Technical Onboarding)
   - [[people/sofie-redo]] (Warehouse Specialist / Inspection Support)
   - [[people/cade-redo]] (Support / Escalations)
+  - [[people/krista-redo]] (Customer Support / SLC Warehouse Coordination)
   - Parker & Conner (Salt Lake Warehouse Operations)
 - **Role in Qalzy Stack:**
   - Handles customer return requests, return label generation, and warranty claims for [[companies/qalzy]].
@@ -31,6 +32,7 @@ aliases:
   - **Status Update (2026-09-28):** Redo notified Qalzy that their platform and warehouse cannot support manual influencer dispatches or offline order fulfillment, stating they are not a good fit for Qalzy's operational model and proposed an offboarding review.
   - **Status Update (2026-09-30):** [[people/kostas-koukoravas]] proposed a workaround to list returned units on an "outlet" storefront where Qalzy can place orders directly to route them to creators without special handling. Also, Qalzy completely removed the conflicting $4.50 "Checkout Plus" return fee button from the Shopify checkout flow due to customer conversion friction.
   - **Status Update (2026-12-30):** [[people/michael-michelis]] escalated a backlog of 16 overdue delivered returns (Dec 17 to 24) at SLC (Store ID `6a1d3b376451dfa83b826e45`) with zero inspections or photos, plus missing photos on `#2868` (`rtrn_4TCH8WWKTBSHM`). [[people/cade-redo|Cade from Redo]] took ownership to reconcile all 16 returns, trace `#3463` and `#3273` (no dock check-in), confirm inspection dates, and enforce photo capture for all returned Qalzy scales regardless of grade.
+  - **Status Update (2026-12-31):** CES 2027 demo scales Order `#4279` (12 White scales) shipped on schedule via UPS `1Z2K45980320197823` to Excalibur Hotel, Las Vegas. Separately, [[people/michael-michelis]] escalated stuck-in-transit Return `#2877` (Tammy LaValley, `rtrn_66RC3FB3VREFH`, `$179.10`, logged at SLC Dec 21 as `ii_33M93GVF5EJT8` without USPS delivery scan); [[people/krista-redo|Krista from Redo]] confirmed the Dec 21 check-in and instructed SLC to mark it received and complete inspection, grading, and photos.
 
 ## Referenced by
 

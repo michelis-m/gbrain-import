@@ -28,6 +28,7 @@ Wellness content creator partnering with [[companies/qalzy]] on a paid video col
 - On 2026-12-26 (19:20 EET), [[people/michael-michelis]] approved the concept and advised introducing the Qalzy product early in the video.
 - On 2026-12-29 (20:52 EET), emailed [[people/michael-michelis]] confirming she has everything filmed and is working on editing today.
 - On 2026-12-30 (09:15 EET), [[people/michael-michelis]] replied thanking her for the update.
+- On 2026-12-31 (21:00 EET), submitted final campaign deliverables via Google Drive (`https://drive.google.com/drive/folders/1y1NDaresUZe-fhEzKaMk3FigUvFaqExf`), including 2 edited versions with slightly different pacing, 3 alternative hooks, and raw footage for ad testing.
 
 ## Timeline
 
@@ -38,3 +39,4 @@ Wellness content creator partnering with [[companies/qalzy]] on a paid video col
 - **2026-12-26** — Pitched creative concept ("Wellness doesn't have to be another full-time job") and updated delivery target to Dec 30, 2026; [[people/michael-michelis]] approved with guidance to introduce the product early.
 - **2026-12-29** — Confirmed all footage is filmed and editing is underway today.
 - **2026-12-30** — [[people/michael-michelis]] acknowledged Brei's filming/editing progress update.
+- **2026-12-31** — Submitted campaign deliverables in Google Drive (`1y1NDaresUZe-fhEzKaMk3FigUvFaqExf`): 2 edited versions, 3 alternative hooks, and raw footage; awaiting review and remaining $125.00 balance payment.

@@ -31,6 +31,10 @@ Qalzy's cross-border fulfilment provider, shipping direct-to-consumer from wareh
 - Additional live defects Qalzy has reported: last-mile tracking showing "delivered" when first-mile shows otherwise and the customer has nothing (Greece and Hong Kong), a parcel delivered to the wrong recipient, missing items in an order, and last-mile tracking numbers that do not resolve on the carrier's own site.
 - On 14 August, Tina from Portless leadership produced a shared "Qalzy - Order Issue Tracker" covering the 13 orders raised so far, with status, issue, actions taken and next steps, and invited Qalzy to add more.
 - Carriers seen in the Qalzy flow: DPD and ACS in Greece, Matkahuolto in Finland, DHL for restricted routes.
+- **Security & Operational Updates (2026-12-30 to 2026-12-31):**
+  - On 2026-12-31 (`trust@portless.com`), Portless disclosed an Intercom data breach affecting contact records in Portless's Intercom account between July 15 and 22, 2026 via compromised integration tokens (potentially exposing name, email, phone, location, device details, and activity dates; no conversations/tickets accessed).
+  - On 2026-12-30, [[people/jay-portless]] confirmed the company field (`"Lucky Star Kennels"`) was missing from Order `#3993`'s shipping label despite Shopify and Pipe17 passing it; [[people/michael-michelis]] demanded Portless cover reshipment and fix the Pipe17-to-USPS label field drop.
+  - On 2026-12-31, [[people/nela-portless]] confirmed Kickstarter import batch `#15` (5 orders) processed, and [[people/aires-portless]] completed an urgent SKU swap (`QZ-01-WHT` to `QZ-01-BLK`) on Order `#4756`.
 
 ## Open threads
 

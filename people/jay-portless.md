@@ -16,6 +16,7 @@ Support specialist at [[companies/portless]] handling order management, cancella
 - On 2026-10-17, placed an immediate fulfillment hold on order #2474 upon request from [[people/kostas-koukoravas]] while Qalzy clarified customer preferences regarding out-of-stock items.
 - On 2026-10-18, processed the removal of SKU `QZ-01-WHT` from order #2474, lifted the fulfillment hold, and confirmed the remainder of the order (`QZ-01-BLK`, `QZ-CC-01`, `QZ-CHG-US`) is being prepped for shipment from the Shenzhen warehouse.
 - On 2026-11-01, handled customer delivery dispute for order #2415 (USPS locker delivery in Newark, CA), confirming Portless carrier policy that packages marked "Delivered" are ineligible for Portless compensation or merchant-free reshipment.
+- On 2026-12-30 (21:06 EET), investigated same-day USPS Return to Sender on Order `#3993` (Star Gray, Lucky Star Kennels, Calera AL, USPS `9235990427704200513561`), noting the company name `"Lucky Star Kennels"` was missing from the shipping label and citing Portless policy not to cover reshipment for incomplete addresses; [[people/michael-michelis]] pushed back at 23:11 EET proving Shopify and Pipe17 passed the company field and requesting Portless cover reshipment plus fix the Pipe17-to-label drop bug.
 
 ## Referenced by
 - Referenced in [Daily Email Summary: 2026-11-01](../emails/2026-11-01_daily_emails)
@@ -32,3 +33,4 @@ Support specialist at [[companies/portless]] handling order management, cancella
 - **2026-10-17** — placed an immediate fulfillment hold on order #2474 upon request from [[people/kostas-koukoravas]] while Qalzy clarified customer preferences regarding out-of-stock items.
 - **2026-10-18** — processed the removal of SKU `QZ-01-WHT` from order #2474, lifted the fulfillment hold, and confirmed the remainder of the order (`QZ-01-BLK`, `QZ-CC-01`, `QZ-CHG-US`) is being prepped for shipment from the Shenzhen w...
 - **2026-11-01** — handled customer delivery dispute for order #2415 (USPS locker delivery in Newark, CA), confirming Portless carrier policy that packages marked "Delivered" are ineligible for Portless compensation or merchant-free res...
+- **2026-12-30** — Reported company name ("Lucky Star Kennels") was missing from Order `#3993` shipping label after same-day USPS RTS; [[people/michael-michelis]] proved Pipe17 passed the company field and demanded Portless cover reshipment and fix the label defect.
