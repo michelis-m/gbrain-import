@@ -35,6 +35,7 @@ Qalzy's cross-border fulfilment provider, shipping direct-to-consumer from wareh
   - On 2026-12-31 (`trust@portless.com`), Portless disclosed an Intercom data breach affecting contact records in Portless's Intercom account between July 15 and 22, 2026 via compromised integration tokens (potentially exposing name, email, phone, location, device details, and activity dates; no conversations/tickets accessed).
   - On 2026-12-30, [[people/jay-portless]] confirmed the company field (`"Lucky Star Kennels"`) was missing from Order `#3993`'s shipping label despite Shopify and Pipe17 passing it; [[people/michael-michelis]] demanded Portless cover reshipment and fix the Pipe17-to-USPS label field drop.
   - On 2026-12-31, [[people/nela-portless]] confirmed Kickstarter import batch `#15` (5 orders) processed, and [[people/aires-portless]] completed an urgent SKU swap (`QZ-01-WHT` to `QZ-01-BLK`) on Order `#4756`.
+  - On 2027-01-01, [[people/maika-portless]] confirmed Order `#4263` (`9235990427704201353326`) scanned at USPS Salt Lake City UT Distribution Center on Dec 31 (5:26 PM). Separately, [[people/michael-michelis]] escalated stalled Order `#4257` (Zack Smith, Milwaukie OR, `FLY1662081086` / USPS `9235990427704201441047`, 14 days post-ship with no USPS handoff scan), and [[people/kostas-koukoravas]] asked Michael to send Kickstarter batch `#15` tracking numbers for a support request.
 
 ## Open threads
 
